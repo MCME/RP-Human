@@ -179,9 +179,13 @@ vec4 sampleColor(vec2 uv) {
 }
 
 // Sodium 0.9.4's own: with Improved Fog the fog, the land's edge and the
-// chunks still fading in fade into the sky behind them, as in 26.4's own
+// chunks still fading in fade into the sky behind them, as in 26.4's own.
+// But without the haze over the land in the open (0 to 1024 blocks deep,
+// heavier when flying over far land): only the fog that ends near, as in the
+// packs' own fog.glsl - under water, in lava or snow, blinded, the Nether.
 vec4 calculateFinalColor(vec4 color) {
-    float environmentalValue = linear_fog_value(v_FragDistance.y, u_EnvironmentFog.x, u_EnvironmentFog.y);
+    float near = 1.0 - smoothstep(96.0, 160.0, u_EnvironmentFog.y);
+    float environmentalValue = linear_fog_value(v_FragDistance.y, u_EnvironmentFog.x, u_EnvironmentFog.y) * near;
     float renderDistanceValue = linear_fog_value(v_FragDistance.x, u_RenderFog.x, u_RenderFog.y);
 
     float environmentalBackgroundValue = smoothstep(ENVIRONMENTAL_BACKGROUND_BLEND_START, 1.0, environmentalValue);
