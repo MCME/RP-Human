@@ -34,7 +34,27 @@
 //      ascent = -(((1 + 1024) << 13) + 4095) = -8 400 895
 // ============================================================
 
-#if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
+// Which text this pass draws. 26.4 marks the world's text with
+// AFFECTED_BY_FOG_AND_LIGHT and leaves the GUI's and the see-through text
+// unmarked (MCME_MC_26_4 comes from the pack's 26.4 overlay); 26.2 and 26.3
+// marked those two with IS_GUI and IS_SEE_THROUGH instead.
+#ifdef MCME_MC_26_4
+    #ifdef AFFECTED_BY_FOG_AND_LIGHT
+        #define MCME_TEXT_IN_WORLD
+    #else
+        // the GUI's, or see-through text in the world: told apart in main
+        #define MCME_TEXT_MAYBE_GUI
+    #endif
+#else
+    #if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
+        #define MCME_TEXT_IN_WORLD
+    #endif
+    #ifdef IS_GUI
+        #define MCME_TEXT_MAYBE_GUI
+    #endif
+#endif
+
+#ifdef MCME_TEXT_IN_WORLD
 #include <minecraft:fog.glsl>
 #include <minecraft:sample_lightmap.glsl>
 #endif
@@ -45,11 +65,11 @@
 layout(location = 0) in vec3 Position;
 layout(location = 1) in vec4 Color;
 layout(location = 2) in vec2 UV0;
-#if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
+#ifdef MCME_TEXT_IN_WORLD
 layout(location = 3) in ivec2 UV2;
 #endif
 
-#if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
+#ifdef MCME_TEXT_IN_WORLD
 uniform sampler2D Sampler2;
 layout(location = 0) out float sphericalVertexDistance;
 layout(location = 1) out float cylindricalVertexDistance;
@@ -58,7 +78,7 @@ layout(location = 1) out float cylindricalVertexDistance;
 layout(location = 2) out vec4 vertexColor;
 layout(location = 3) out vec2 texCoord0;
 
-#ifdef IS_GUI
+#ifdef MCME_TEXT_MAYBE_GUI
 // ── Encoding constants – must match the font ascent formula ──
 #define HEIGHT_BIT    13
 #define HEIGHT_MASK   4095 // (1 << (HEIGHT_BIT-1)) -> Used to set all the HEIGHT offset bits
@@ -76,12 +96,12 @@ layout(location = 3) out vec2 texCoord0;
 void main() {
     vec3 pos = Position;
 
-    #ifdef IS_GUI
-    // IS_GUI is defined by Minecraft (in RenderPipelines) when it compiles this
-    // file for the gui_text pipeline — the pass that draws 2D UI elements
-    // (e.g. the action bar).  The world-text and see-through pipelines compile
-    // the same file without it, so everything below is stripped out of them at
-    // compile time and costs those passes nothing.
+    #ifdef MCME_TEXT_MAYBE_GUI
+    // MCME_TEXT_MAYBE_GUI (above) is set when Minecraft compiles this file for
+    // the gui_text pipeline — the pass that draws 2D UI elements (e.g. the
+    // action bar) — and, from 26.4, for the see-through text too. The
+    // world-text pipeline compiles the same file without it, so everything
+    // below is stripped out of it at compile time and costs it nothing.
     //
     // In this pass the projection matrix provided by Minecraft is an
     // orthographic matrix that scales and translates GUI-pixel coordinates
@@ -90,7 +110,9 @@ void main() {
     // Screen size in GUI pixels
     // proj[0][0] = 2 / guiWidth, proj[1][1] = -2 / guiHeight -> reversing these to get the width (x) and height (y)
     vec2 ui = ceil(2.0 / vec2(ProjMat[0][0], -ProjMat[1][1]));
-    bool isBelowScreen = pos.y >= ui.y;
+    // only the GUI's projection is orthographic: from 26.4 the see-through
+    // text in the world gets here too, and stays where it is
+    bool isBelowScreen = ProjMat[3][3] == 1.0 && pos.y >= ui.y;
 
     if (isBelowScreen) {
         // Shift out the lower HEIGHT_BIT bits to get the magic bit and element ID
@@ -158,7 +180,7 @@ void main() {
 
     gl_Position = ProjMat * ModelViewMat * vec4(pos, 1.0);
 
-    #if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
+    #ifdef MCME_TEXT_IN_WORLD
     sphericalVertexDistance = fog_spherical_distance(Position);
     cylindricalVertexDistance = fog_cylindrical_distance(Position);
     vertexColor = Color * sample_lightmap(Sampler2, UV2);
