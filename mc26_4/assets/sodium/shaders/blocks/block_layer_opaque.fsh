@@ -3,8 +3,8 @@
 
 // 26.4's copy of the shader base's block_layer_opaque.fsh (see
 // block_layer_opaque.vsh): 26.3's merged onto Sodium 0.9.4's own, with the
-// boat's water mask (CHECK_WATER_MASK). The fog stays Sodium's linear fog, as
-// on 26.3, not 0.9.4's own that fades into the sky (IMPROVED_FOG).
+// boat's water mask (CHECK_WATER_MASK). The fog is 0.9.4's own, which with
+// Improved Fog (IMPROVED_FOG) fades into the sky behind the land.
 //
 // From 26.3 translucent terrain is drawn three times
 // when the game sorts transparency itself (OIT_*): twice for its alpha only,
@@ -178,14 +178,37 @@ vec4 sampleColor(vec2 uv) {
     return u_UseRGSS ? sampleRGSS(u_BlockTex, uv, u_TexelSize) : sampleNearest(u_BlockTex, uv, u_TexelSize);
 }
 
+// Sodium 0.9.4's own: with Improved Fog the fog, the land's edge and the
+// chunks still fading in fade into the sky behind them, as in 26.4's own
 vec4 calculateFinalColor(vec4 color) {
+    float environmentalValue = linear_fog_value(v_FragDistance.y, u_EnvironmentFog.x, u_EnvironmentFog.y);
+    float renderDistanceValue = linear_fog_value(v_FragDistance.x, u_RenderFog.x, u_RenderFog.y);
+
+    float environmentalBackgroundValue = smoothstep(ENVIRONMENTAL_BACKGROUND_BLEND_START, 1.0, environmentalValue);
+
+    float fogValue = max(environmentalValue, renderDistanceValue);
+
+    float backgroundFogValue = max(environmentalBackgroundValue, renderDistanceValue);
+
+    if (backgroundFogValue > 0.0 || v_fadeFactor < 1.0) {
+        #ifdef IMPROVED_FOG
+        vec3 backgroundColor = sampleBackgroundColor(ivec2(gl_FragCoord.xy));
+        vec3 targetColor = mix(u_FogColor.rgb, backgroundColor, backgroundFogValue);
+        #else
+        vec3 backgroundColor = u_FogColor.rgb;
+        vec3 targetColor = backgroundColor;
+        #endif
+        vec3 foggedColor = mix(color.rgb, targetColor, fogValue);
+        vec3 foggedFadedColor = mix(backgroundColor, foggedColor, v_fadeFactor);
+        color = vec4(foggedFadedColor, color.a);
+    } else {
+        color.rgb = mix(color.rgb, u_FogColor.rgb, fogValue);
+    }
     #ifdef OIT_ACCUMULATE
     color = sampleColorForAccumulation(color);
-    vec4 fogColor = vec4(u_FogColor.rgb * color.a, u_FogColor.a);
-    #else
-    vec4 fogColor = u_FogColor;
     #endif
-    return _linearFog(color, v_FragDistance, fogColor, u_EnvironmentFog, u_RenderFog, v_fadeFactor);
+
+    return color;
 }
 
 void main() {

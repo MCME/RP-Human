@@ -6,8 +6,8 @@
 // new in 26.4. Translucent terrain is drawn three times when the game sorts
 // transparency itself (OIT_*): twice for its alpha only, then for its colour.
 // Water has to come out with the same alpha in all three, so it is worked out
-// in full each time. 26.4's own terrain fades the fog into the sky behind it
-// (IMPROVED_FOG); the packs keep their own fog (fog.glsl), so this doesn't.
+// in full each time. With Improved Fog (IMPROVED_FOG) the land's edge fades
+// into the sky behind it, as in 26.4's own (calculateFinalColor).
 // Keep it in step with the 26.2 one in assets/ and 26.3's.
 
 // this is 26.4 or newer (shader_base.overlay_defines), for the includes
@@ -20,6 +20,13 @@
 #include <minecraft:terrainglobals.glsl>
 
 uniform sampler2D Sampler0;
+#ifdef IMPROVED_FOG
+uniform sampler2D SkySampler;
+#ifdef CLOUDS_IN_FOG
+uniform sampler2D CloudsSampler;
+uniform sampler2D CloudsDepthSampler;
+#endif
+#endif
 #ifdef CHECK_WATER_MASK
 // where a boat is, the depth of its inside: the water doesn't show there
 uniform sampler2D WaterMaskSampler;
@@ -81,14 +88,46 @@ vec4 sampleColor(vec2 uv) {
     return UseRgss == 1 ? sampleRGSS(Sampler0, uv, 1.0f / TextureSize) : sampleNearest(Sampler0, uv, 1.0f / TextureSize);
 }
 
+#ifdef IMPROVED_FOG
+// what is behind the terrain: the sky as it was drawn this frame, and the
+// clouds where they are further off (vanilla's own)
+vec3 sampleBackgroundColor(ivec2 pixelCoords) {
+    vec3 skyColor = texelFetch(SkySampler, pixelCoords, 0).rgb;
+    #ifdef CLOUDS_IN_FOG
+    vec4 cloudColor = texelFetch(CloudsSampler, pixelCoords, 0);
+    float cloudDepth = texelFetch(CloudsDepthSampler, pixelCoords, 0).r;
+    float cloudsBehind = step(cloudDepth, gl_FragCoord.z);
+    return mix(skyColor, cloudColor.rgb / (cloudColor.a > 0.0 ? cloudColor.a : 1.0), cloudColor.a * cloudsBehind);
+    #else
+    return skyColor;
+    #endif
+}
+#endif
+
+// The packs' own fog (fog.glsl), and - with Improved Fog - the last stretch of
+// the render distance and the chunks still fading in, faded into the sky
+// behind them as in 26.4's own terrain, so the land's edge meets the sky
+// without a line. The render distance's fog is only that edge (a tenth of it,
+// 4 to 64 blocks): the far terrain stays clear.
 vec4 calculateFinalColor(vec4 color) {
+    float fogValue = total_fog_value(sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd) * FogColor.a;
+    #ifdef IMPROVED_FOG
+    float edgeValue = linear_fog_value(cylindricalVertexDistance, FogRenderDistanceStart, FogRenderDistanceEnd);
+    float backgroundValue = max(smoothstep(0.9, 1.0, fogValue), edgeValue);
+    if (backgroundValue > 0.0 || chunkVisibility < 1.0) {
+        vec3 background = sampleBackgroundColor(ivec2(gl_FragCoord.xy));
+        vec3 fogged = mix(color.rgb, mix(FogColor.rgb, background, backgroundValue), max(fogValue, edgeValue));
+        color.rgb = mix(background, fogged, chunkVisibility);
+    } else {
+        color.rgb = mix(color.rgb, FogColor.rgb, fogValue);
+    }
+    #else
+    color.rgb = mix(color.rgb, FogColor.rgb, fogValue);
+    #endif
     #ifdef OIT_ACCUMULATE
     color = sampleColorForAccumulation(color);
-    vec4 fogColor = vec4(FogColor.rgb * color.a, FogColor.a);
-    #else
-    vec4 fogColor = FogColor;
     #endif
-    return apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, fogColor);
+    return color;
 }
 
 void main() {
@@ -122,8 +161,9 @@ void main() {
 
     #include <minecraft:mcme_modules_main.glsl>
     #include <minecraft:mcme_hook_fragment_main.glsl>
-    #ifndef OIT_ALPHA_ONLY
-    // A chunk that has just loaded fades in from the fog colour, as in vanilla.
+    #if !defined(OIT_ALPHA_ONLY) && !defined(IMPROVED_FOG)
+    // A chunk that has just loaded fades in from the fog colour, as in vanilla
+    // (with Improved Fog, from the sky behind it: calculateFinalColor).
     color = mix(FogColor * vec4(1, 1, 1, color.a), color, chunkVisibility);
     #endif
 

@@ -26,9 +26,16 @@ float linear_fog_value(float vertexDistance, float fogStart, float fogEnd) {
 // at least 768 blocks deep even in rain). It keeps the fog that ends near:
 // under water (96 blocks at most), in lava (1, or 5 resisting fire), in
 // powder snow (2), blinded or in darkness - and the Nether's (96). It goes by
-// where the game's own environmental fog ends, whatever the shader passes:
-// the sky passes its own distances.
+// where the game's own environmental fog ends, whatever the shader passes.
+//
+// The sky keeps vanilla's fog: it passes its own distances (from 0 to
+// FogSkyEnd, and FogSkyEnd for the render distance's, which nothing else
+// does), and fades into the fog colour towards the horizon, so it meets the
+// land and the frame's clear colour below it without a line.
 float total_fog_value(float sphericalVertexDistance, float cylindricalVertexDistance, float environmentalStart, float environmentalEnd, float renderDistanceStart, float renderDistanceEnd) {
+    if (environmentalStart == 0.0 && renderDistanceStart == renderDistanceEnd && environmentalEnd == renderDistanceEnd) {
+        return max(linear_fog_value(sphericalVertexDistance, environmentalStart, environmentalEnd), linear_fog_value(cylindricalVertexDistance, renderDistanceStart, renderDistanceEnd));
+    }
     float near = 1.0 - smoothstep(96.0, 160.0, FogEnvironmentalEnd);
     return linear_fog_value(sphericalVertexDistance, environmentalStart, environmentalEnd) * near;
 }
