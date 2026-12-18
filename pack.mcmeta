@@ -2,8 +2,8 @@
   "pack": {
     "pack_format": 88,
     "min_format": 88,
-    "max_format": 97,
-    "description": "MCME Human v4.1.10 for MC 26.3 (and 26.2)"
+    "max_format": 999,
+    "description": "MCME Human v4.1.21 for MC 26.2-26.4+"
   },
   "sodium": {
     "ignored_shaders": [
@@ -16,8 +16,13 @@
     "entries": [
       {
         "min_format": 97,
-        "max_format": 97,
+        "max_format": 103,
         "directory": "mc26_3"
+      },
+      {
+        "min_format": 104,
+        "max_format": 999,
+        "directory": "mc26_4"
       }
     ]
   }
