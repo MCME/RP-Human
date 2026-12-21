@@ -127,6 +127,13 @@
                 }
             },
             {
+                "threshold": 19,
+                "model": {
+                    "type": "model",
+                    "model": "item/chorus_plant_inventory"
+                }
+            },
+            {
                 "threshold": 25,
                 "model": {
                     "type": "model",
@@ -831,6 +838,13 @@
                 "model": {
                     "type": "model",
                     "model": "block/grass_block_white_concrete_inventory"
+                }
+            },
+            {
+                "threshold": 128,
+                "model": {
+                    "type": "model",
+                    "model": "block/wooden_door_bottom"
                 }
             },
             {
@@ -7118,6 +7132,20 @@
                 }
             },
             {
+                "threshold": 1256,
+                "model": {
+                    "type": "model",
+                    "model": "block/cobblestone_quarter_block_top"
+                }
+            },
+            {
+                "threshold": 1257,
+                "model": {
+                    "type": "model",
+                    "model": "block/rohan_spear_single"
+                }
+            },
+            {
                 "threshold": 1410,
                 "model": {
                     "type": "model",
@@ -7368,7 +7396,22 @@
                     "type": "model",
                     "model": "block/xmas/xmas_snow_offset"
                 }
+            },
+            {
+                "threshold": 2647,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_plastered_river_cobble"
+                }
+            },
+            {
+                "threshold": 2648,
+                "model": {
+                    "type": "model",
+                    "model": "block/hanging_spices"
+                }
             }
         ]
-    }
+    },
+    "oversized_in_gui": true
 }

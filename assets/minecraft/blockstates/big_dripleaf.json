@@ -36,6 +36,14 @@
 	{ "model": "block/blue_throatwort_2", "y": 90 },
 	{ "model": "block/blue_throatwort_2", "y": 180 },
 	{ "model": "block/blue_throatwort_2", "y": 270 }
+	] },
+	{ "when":{
+		"waterlogged": "false", "facing": "west", "tilt": "full"},
+		"apply": [
+	{ "model": "block/hanging_spices" },
+	{ "model": "block/hanging_spices", "y": 90 },
+	{ "model": "block/hanging_spices", "y": 180 },
+	{ "model": "block/hanging_spices", "y": 270 }
 	] }
 	
 ]

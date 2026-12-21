@@ -1,60 +1,60 @@
 {
   "variants": {
     "facing=north,half=upper,hinge=right,open=false,powered=false": [
-		{ "model": "minecraft:block/dark_thatch_offset_down", "y": 270, "uvlock": true },
-		{ "model": "minecraft:block/dark_thatch_offset_down_2", "y": 270, "uvlock": true },
-		{ "model": "minecraft:block/dark_thatch_offset_down_3", "y": 270, "uvlock": true },
-		{ "model": "minecraft:block/dark_thatch_offset_down_4", "y": 270, "uvlock": true },
-		{ "model": "minecraft:block/dark_thatch_offset_down_5", "y": 270, "uvlock": true }
+		{ "model": "minecraft:block/dark_thatch_offset_down", "y": 0, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_down_2", "y": 0, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_down_3", "y": 0, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_down_4", "y": 0, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_down_5", "y": 0, "uvlock": true }
 	],
     "facing=east,half=upper,hinge=right,open=false,powered=false": [
-		{ "model": "minecraft:block/dark_thatch_offset_down" },
-		{ "model": "minecraft:block/dark_thatch_offset_down_2" },
-		{ "model": "minecraft:block/dark_thatch_offset_down_3" },
-		{ "model": "minecraft:block/dark_thatch_offset_down_4" },
-		{ "model": "minecraft:block/dark_thatch_offset_down_5" }
-	],
-    "facing=south,half=upper,hinge=right,open=false,powered=false": [
 		{ "model": "minecraft:block/dark_thatch_offset_down", "y": 90, "uvlock": true },
 		{ "model": "minecraft:block/dark_thatch_offset_down_2", "y": 90, "uvlock": true },
 		{ "model": "minecraft:block/dark_thatch_offset_down_3", "y": 90, "uvlock": true },
 		{ "model": "minecraft:block/dark_thatch_offset_down_4", "y": 90, "uvlock": true },
 		{ "model": "minecraft:block/dark_thatch_offset_down_5", "y": 90, "uvlock": true }
 	],
-    "facing=west,half=upper,hinge=right,open=false,powered=false": [
+    "facing=south,half=upper,hinge=right,open=false,powered=false": [
 		{ "model": "minecraft:block/dark_thatch_offset_down", "y": 180, "uvlock": true },
 		{ "model": "minecraft:block/dark_thatch_offset_down_2", "y": 180, "uvlock": true },
 		{ "model": "minecraft:block/dark_thatch_offset_down_3", "y": 180, "uvlock": true },
 		{ "model": "minecraft:block/dark_thatch_offset_down_4", "y": 180, "uvlock": true },
 		{ "model": "minecraft:block/dark_thatch_offset_down_5", "y": 180, "uvlock": true }
 	],
+    "facing=west,half=upper,hinge=right,open=false,powered=false": [
+		{ "model": "minecraft:block/dark_thatch_offset_down", "y": 270, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_down_2", "y": 270, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_down_3", "y": 270, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_down_4", "y": 270, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_down_5", "y": 270, "uvlock": true }
+	],
     "facing=north,half=upper,hinge=right,open=true,powered=false": [
-		{ "model": "minecraft:block/dark_thatch_offset_up", "y": 90, "uvlock": true },
-		{ "model": "minecraft:block/dark_thatch_offset_up_2", "y": 90, "uvlock": true },
-		{ "model": "minecraft:block/dark_thatch_offset_up_3", "y": 90, "uvlock": true },
-		{ "model": "minecraft:block/dark_thatch_offset_up_4", "y": 90, "uvlock": true },
-		{ "model": "minecraft:block/dark_thatch_offset_up_5", "y": 90, "uvlock": true }
-	],
-    "facing=east,half=upper,hinge=right,open=true,powered=false": [
-		{ "model": "minecraft:block/dark_thatch_offset_up", "y": 180, "uvlock": true },
-		{ "model": "minecraft:block/dark_thatch_offset_up_2", "y": 180, "uvlock": true },
-		{ "model": "minecraft:block/dark_thatch_offset_up_3", "y": 180, "uvlock": true },
-		{ "model": "minecraft:block/dark_thatch_offset_up_4", "y": 180, "uvlock": true },
-		{ "model": "minecraft:block/dark_thatch_offset_up_5", "y": 180, "uvlock": true }
-	],
-    "facing=south,half=upper,hinge=right,open=true,powered=false": [
 		{ "model": "minecraft:block/dark_thatch_offset_up", "y": 270, "uvlock": true },
 		{ "model": "minecraft:block/dark_thatch_offset_up_2", "y": 270, "uvlock": true },
 		{ "model": "minecraft:block/dark_thatch_offset_up_3", "y": 270, "uvlock": true },
 		{ "model": "minecraft:block/dark_thatch_offset_up_4", "y": 270, "uvlock": true },
 		{ "model": "minecraft:block/dark_thatch_offset_up_5", "y": 270, "uvlock": true }
 	],
+    "facing=east,half=upper,hinge=right,open=true,powered=false": [
+		{ "model": "minecraft:block/dark_thatch_offset_up", "y": 0, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_up_2", "y": 0, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_up_3", "y": 0, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_up_4", "y": 0, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_up_5", "y": 0, "uvlock": true }
+	],
+    "facing=south,half=upper,hinge=right,open=true,powered=false": [
+		{ "model": "minecraft:block/dark_thatch_offset_up", "y": 90, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_up_2", "y": 90, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_up_3", "y": 90, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_up_4", "y": 90, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_up_5", "y": 90, "uvlock": true }
+	],
     "facing=west,half=upper,hinge=right,open=true,powered=false": [
-		{ "model": "minecraft:block/dark_thatch_offset_up" },
-		{ "model": "minecraft:block/dark_thatch_offset_up_2" },
-		{ "model": "minecraft:block/dark_thatch_offset_up_3" },
-		{ "model": "minecraft:block/dark_thatch_offset_up_4" },
-		{ "model": "minecraft:block/dark_thatch_offset_up_5" }
+		{ "model": "minecraft:block/dark_thatch_offset_up", "y": 180, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_up_2", "y": 180, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_up_3", "y": 180, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_up_4", "y": 180, "uvlock": true },
+		{ "model": "minecraft:block/dark_thatch_offset_up_5", "y": 180, "uvlock": true }
 	],
 	"facing=north,half=upper,hinge=left,open=true,powered=false": [
 		{ "model": "minecraft:block/orange_shingles_offset_up_1", "y": 90, "uvlock": true },
