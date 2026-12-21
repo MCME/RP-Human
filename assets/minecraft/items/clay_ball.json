@@ -5709,7 +5709,7 @@
                 "threshold": 904,
                 "model": {
                     "type": "model",
-                    "model": "item/inv_mist"
+                    "model": "block/inventory/inv_mist_2"
                 }
             },
             {
@@ -7177,7 +7177,7 @@
                 "threshold": 2530,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_candycane_cross_ground"
+                    "model": "block/xmas/xmas_candycane_ground"
                 }
             },
             {
@@ -7191,133 +7191,182 @@
                 "threshold": 2532,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_green_present"
+                    "model": "block/xmas/xmas_presents_pile_1"
                 }
             },
             {
                 "threshold": 2533,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_blue_present"
+                    "model": "block/xmas/xmas_mistletoe"
                 }
             },
             {
                 "threshold": 2534,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_presents_pile_1"
+                    "model": "block/xmas/xmas_ornament_1"
                 }
             },
             {
                 "threshold": 2535,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_mistletoe"
+                    "model": "block/xmas/xmas_ornament_2"
                 }
             },
             {
                 "threshold": 2536,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_ornament_1"
+                    "model": "block/xmas/xmas_red_gumdrop"
                 }
             },
             {
                 "threshold": 2537,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_ornament_2"
+                    "model": "block/xmas/xmas_orange_gumdrop"
                 }
             },
             {
                 "threshold": 2538,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_red_gumdrop"
+                    "model": "block/xmas/xmas_cookies_1"
                 }
             },
             {
                 "threshold": 2539,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_orange_gumdrop"
+                    "model": "block/xmas/xmas_lights_middle"
                 }
             },
             {
                 "threshold": 2540,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_green_gumdrop"
+                    "model": "block/xmas/xmas_lights_left"
                 }
             },
             {
                 "threshold": 2541,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_yellow_gumdrop"
+                    "model": "block/xmas/xmas_lights_right"
                 }
             },
             {
                 "threshold": 2542,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_purple_gumdrop"
+                    "model": "block/xmas/xmas_icicles_left"
                 }
             },
             {
                 "threshold": 2543,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_cookies_1"
+                    "model": "block/xmas/xmas_icicles_middle"
                 }
             },
             {
                 "threshold": 2544,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_lights_middle"
+                    "model": "block/xmas/xmas_icicles_right"
                 }
             },
             {
                 "threshold": 2545,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_lights_left"
+                    "model": "block/xmas/stockings/xmas_sock_display"
                 }
             },
             {
                 "threshold": 2546,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_lights_right"
+                    "model": "block/xmas/xmas_sack"
                 }
             },
             {
                 "threshold": 2547,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_icicles_middle"
+                    "model": "block/xmas/xmas_ornament_1_offset"
                 }
             },
             {
                 "threshold": 2548,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_icicles_left"
+                    "model": "block/xmas/xmas_ornament_2_offset"
                 }
             },
             {
                 "threshold": 2549,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/xmas_icicles_right"
+                    "model": "block/xmas/xmas_star"
                 }
             },
             {
                 "threshold": 2550,
                 "model": {
                     "type": "model",
-                    "model": "block/xmas/stockings/xmas_sock_display"
+                    "model": "block/xmas/xmas_cocoa_mug_1"
+                }
+            },
+            {
+                "threshold": 2551,
+                "model": {
+                    "type": "model",
+                    "model": "block/xmas/xmas_snow_block"
+                }
+            },
+            {
+                "threshold": 2552,
+                "model": {
+                    "type": "model",
+                    "model": "block/xmas/xmas_snow_vert_slab"
+                }
+            },
+            {
+                "threshold": 2553,
+                "model": {
+                    "type": "model",
+                    "model": "block/xmas/xmas_snow_thin_slab"
+                }
+            },
+            {
+                "threshold": 2554,
+                "model": {
+                    "type": "model",
+                    "model": "block/xmas/xmas_snow_vert_thin_slab"
+                }
+            },
+            {
+                "threshold": 2555,
+                "model": {
+                    "type": "model",
+                    "model": "block/xmas/xmas_snow_quarter_lower"
+                }
+            },
+            {
+                "threshold": 2556,
+                "model": {
+                    "type": "model",
+                    "model": "block/xmas/xmas_snow_quarter_upper"
+                }
+            },
+            {
+                "threshold": 2557,
+                "model": {
+                    "type": "model",
+                    "model": "block/xmas/xmas_snow_offset"
                 }
             }
         ]

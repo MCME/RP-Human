@@ -66,11 +66,18 @@
           "type": "minecraft:model",
           "model": "minecraft:item/xmas_hat_manager"
         }
+      },
+	  {
+        "threshold": 1110,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/xmas_rudolph_antlers"
+        }
       }
     ],
     "fallback": {
       "type": "minecraft:model",
-      "model": "minecraft:item/carved_pumpkin"
+      "model": "minecraft:block/carved_pumpkin"
     }
   }
 }
