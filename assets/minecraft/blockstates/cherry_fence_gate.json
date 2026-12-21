@@ -101,6 +101,103 @@
         "uvlock": true,
         "y": 270
       }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "in_wall": "false",
+        "open": "true",
+        "powered": "true"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_plastered_river_cobble",
+          "uvlock": true
+        },
+        {
+          "model": "block/vertical_slab_plastered_river_cobble_2",
+          "uvlock": true
+        },
+        {
+          "model": "block/vertical_slab_plastered_river_cobble_3",
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "facing": "west",
+        "in_wall": "false",
+        "open": "true",
+        "powered": "true"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_plastered_river_cobble",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "block/vertical_slab_plastered_river_cobble_2",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "block/vertical_slab_plastered_river_cobble_3",
+          "uvlock": true,
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "facing": "north",
+        "in_wall": "false",
+        "open": "true",
+        "powered": "true"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_plastered_river_cobble",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "block/vertical_slab_plastered_river_cobble_2",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "block/vertical_slab_plastered_river_cobble_3",
+          "uvlock": true,
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "facing": "east",
+        "in_wall": "false",
+        "open": "true",
+        "powered": "true"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_plastered_river_cobble",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "block/vertical_slab_plastered_river_cobble_2",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "block/vertical_slab_plastered_river_cobble_3",
+          "uvlock": true,
+          "y": 270
+        }
+      ]
     }
   ]
 }

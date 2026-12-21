@@ -171,6 +171,10 @@
     "facing=south,half=top,open=true,powered=false": {"model":"block/xmas/xmas_icicles_middle","y":0},
     "facing=south,half=top,open=true,powered=true": {"model":"block/xmas/xmas_icicles_left","y":0},
     "facing=south,half=bottom,open=true,powered=true": {"model":"block/xmas/xmas_icicles_right","y":0},
+    "facing=south,half=bottom,open=true,powered=false,waterlogged=false": {"model":"block/cobblestone_quarter_block_top", "y": 180, "uvlock": true},
+    "facing=north,half=bottom,open=true,powered=false,waterlogged=false": {"model":"block/cobblestone_quarter_block_top","y":0,"uvlock":true},
+    "facing=east,half=bottom,open=true,powered=true,waterlogged=false": {"model":"block/cobblestone_quarter_block_top","y":90,"uvlock":true},
+    "facing=west,half=bottom,open=true,powered=false,waterlogged=false": {"model":"block/cobblestone_quarter_block_top","y":270,"uvlock":true},
     
     "facing=west,half=top,open=true,powered=false": {"model":"block/xmas/xmas_icicles_middle","y":90},
     "facing=west,half=top,open=true,powered=true": {"model":"block/xmas/xmas_icicles_left","y":90},

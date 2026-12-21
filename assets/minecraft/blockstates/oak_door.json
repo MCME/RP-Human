@@ -9,7 +9,7 @@
         "powered": "false"
       },
       "apply": {
-        "model": "block/wooden_door_bottom"
+        "model": "block/wooden_door_bottom", "y": 90
       }
     },
     {
@@ -22,7 +22,7 @@
       },
       "apply": {
         "model": "block/wooden_door_bottom",
-        "y": 90
+        "y": 180
       }
     },
     {
@@ -35,7 +35,7 @@
       },
       "apply": {
         "model": "block/wooden_door_bottom",
-        "y": 180
+        "y": 270
       }
     },
     {
@@ -48,7 +48,7 @@
       },
       "apply": {
         "model": "block/wooden_door_bottom",
-        "y": 270
+        "y": 0
       }
     },
     {
@@ -60,7 +60,7 @@
         "powered": "false"
       },
       "apply": {
-        "model": "block/wooden_door_bottom_rh"
+        "model": "block/wooden_door_bottom_rh", "y": 90
       }
     },
     {
@@ -73,7 +73,7 @@
       },
       "apply": {
         "model": "block/wooden_door_bottom_rh",
-        "y": 90
+        "y": 180
       }
     },
     {
@@ -86,7 +86,7 @@
       },
       "apply": {
         "model": "block/wooden_door_bottom_rh",
-        "y": 180
+        "y": 270
       }
     },
     {
@@ -99,7 +99,7 @@
       },
       "apply": {
         "model": "block/wooden_door_bottom_rh",
-        "y": 270
+        "y": 0
       }
     },
     {
@@ -112,7 +112,7 @@
       },
       "apply": {
         "model": "block/wooden_door_bottom_rh_open",
-        "y": 90
+        "y": 180
       }
     },
     {
@@ -125,7 +125,7 @@
       },
       "apply": {
         "model": "block/wooden_door_bottom_rh_open",
-        "y": 180
+        "y": 270
       }
     },
     {
@@ -138,7 +138,7 @@
       },
       "apply": {
         "model": "block/wooden_door_bottom_rh_open",
-        "y": 270
+        "y": 0
       }
     },
     {
@@ -150,7 +150,7 @@
         "powered": "false"
       },
       "apply": {
-        "model": "block/wooden_door_bottom_rh_open"
+        "model": "block/wooden_door_bottom_rh_open", "y": 90
       }
     },
     {
@@ -163,7 +163,7 @@
       },
       "apply": {
         "model": "block/wooden_door_bottom_open",
-        "y": 270
+        "y": 0
       }
     },
     {
@@ -175,25 +175,12 @@
         "powered": "false"
       },
       "apply": {
-        "model": "block/wooden_door_bottom_open"
+        "model": "block/wooden_door_bottom_open", "y": 90
       }
     },
     {
       "when": {
         "facing": "west",
-        "half": "lower",
-        "hinge": "right",
-        "open": "true",
-        "powered": "false"
-      },
-      "apply": {
-        "model": "block/wooden_door_bottom_open",
-        "y": 90
-      }
-    },
-    {
-      "when": {
-        "facing": "north",
         "half": "lower",
         "hinge": "right",
         "open": "true",
@@ -206,6 +193,19 @@
     },
     {
       "when": {
+        "facing": "north",
+        "half": "lower",
+        "hinge": "right",
+        "open": "true",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "block/wooden_door_bottom_open",
+        "y": 270
+      }
+    },
+    {
+      "when": {
         "facing": "east",
         "half": "upper",
         "hinge": "left",
@@ -213,7 +213,7 @@
         "powered": "false"
       },
       "apply": {
-        "model": "block/wooden_door_top"
+        "model": "block/wooden_door_top", "y": 90
       }
     },
     {
@@ -226,7 +226,7 @@
       },
       "apply": {
         "model": "block/wooden_door_top",
-        "y": 90
+        "y": 180
       }
     },
     {
@@ -239,7 +239,7 @@
       },
       "apply": {
         "model": "block/wooden_door_top",
-        "y": 180
+        "y": 270
       }
     },
     {
@@ -252,7 +252,7 @@
       },
       "apply": {
         "model": "block/wooden_door_top",
-        "y": 270
+        "y": 0
       }
     },
     {
@@ -264,7 +264,7 @@
         "powered": "false"
       },
       "apply": {
-        "model": "block/wooden_door_top_rh"
+        "model": "block/wooden_door_top_rh", "y": 90
       }
     },
     {
@@ -277,7 +277,7 @@
       },
       "apply": {
         "model": "block/wooden_door_top_rh",
-        "y": 90
+        "y": 180
       }
     },
     {
@@ -290,7 +290,7 @@
       },
       "apply": {
         "model": "block/wooden_door_top_rh",
-        "y": 180
+        "y": 270
       }
     },
     {
@@ -303,7 +303,7 @@
       },
       "apply": {
         "model": "block/wooden_door_top_rh",
-        "y": 270
+        "y": 0
       }
     },
     {
@@ -316,7 +316,7 @@
       },
       "apply": {
         "model": "block/wooden_door_top_rh_open",
-        "y": 90
+        "y": 180
       }
     },
     {
@@ -329,7 +329,7 @@
       },
       "apply": {
         "model": "block/wooden_door_top_rh_open",
-        "y": 180
+        "y": 270
       }
     },
     {
@@ -342,7 +342,7 @@
       },
       "apply": {
         "model": "block/wooden_door_top_rh_open",
-        "y": 270
+        "y": 0
       }
     },
     {
@@ -354,7 +354,7 @@
         "powered": "false"
       },
       "apply": {
-        "model": "block/wooden_door_top_rh_open"
+        "model": "block/wooden_door_top_rh_open", "y": 90
       }
     },
     {
@@ -367,7 +367,7 @@
       },
       "apply": {
         "model": "block/wooden_door_top_open",
-        "y": 270
+        "y": 0
       }
     },
     {
@@ -379,7 +379,7 @@
         "powered": "false"
       },
       "apply": {
-        "model": "block/wooden_door_top_open"
+        "model": "block/wooden_door_top_open", "y": 90
       }
     },
     {
@@ -392,7 +392,7 @@
       },
       "apply": {
         "model": "block/wooden_door_top_open",
-        "y": 90
+        "y": 180
       }
     },
     {
@@ -405,7 +405,7 @@
       },
       "apply": {
         "model": "block/wooden_door_top_open",
-        "y": 180
+        "y": 270
       }
     },
     {

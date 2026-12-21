@@ -9,22 +9,6 @@
         "powered": "false"
       },
       "apply": [
-	  {"model": "block/spruce_door_bottom"},
-	  {"model": "block/spruce_door_bottom_2"},
-	  {"model": "block/spruce_door_bottom_3"},
-	  {"model": "block/spruce_door_bottom_4"},
-	  {"model": "block/spruce_door_bottom_5"}
-	  ]
-    },
-    {
-      "when": {
-        "facing": "south",
-        "half": "lower",
-        "hinge": "left",
-        "open": "false",
-        "powered": "false"
-      },
-      "apply": [
 	  {"model": "block/spruce_door_bottom", "y": 90},
 	  {"model": "block/spruce_door_bottom_2", "y": 90},
 	  {"model": "block/spruce_door_bottom_3", "y": 90},
@@ -34,7 +18,7 @@
     },
     {
       "when": {
-        "facing": "west",
+        "facing": "south",
         "half": "lower",
         "hinge": "left",
         "open": "false",
@@ -50,7 +34,7 @@
     },
     {
       "when": {
-        "facing": "north",
+        "facing": "west",
         "half": "lower",
         "hinge": "left",
         "open": "false",
@@ -62,6 +46,22 @@
 	  {"model": "block/spruce_door_bottom_3", "y": 270},
 	  {"model": "block/spruce_door_bottom_4", "y": 270},
 	  {"model": "block/spruce_door_bottom_5", "y": 270}
+	  ]
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower",
+        "hinge": "left",
+        "open": "false",
+        "powered": "false"
+      },
+      "apply": [
+	  {"model": "block/spruce_door_bottom", "y": 0},
+	  {"model": "block/spruce_door_bottom_2", "y": 0},
+	  {"model": "block/spruce_door_bottom_3", "y": 0},
+	  {"model": "block/spruce_door_bottom_4", "y": 0},
+	  {"model": "block/spruce_door_bottom_5", "y": 0}
 	  ]
     },
     {
@@ -134,7 +134,7 @@
       },
       "apply": {
         "model": "block/spruce_door_bottom_rh_open",
-        "y": 90
+        "y": 180
       }
     },
     {
@@ -147,7 +147,7 @@
       },
       "apply": {
         "model": "block/spruce_door_bottom_rh_open",
-        "y": 180
+        "y": 270
       }
     },
     {
@@ -160,7 +160,7 @@
       },
       "apply": {
         "model": "block/spruce_door_bottom_rh_open",
-        "y": 270
+        "y": 0
       }
     },
     {
@@ -172,7 +172,7 @@
         "powered": "false"
       },
       "apply": {
-        "model": "block/spruce_door_bottom_rh_open"
+        "model": "block/spruce_door_bottom_rh_open", "y": 90
       }
     },
     {
