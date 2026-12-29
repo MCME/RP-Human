@@ -1,201 +1,470 @@
 {
   "variants": 
 	{
-    "facing=north,half=lower,hinge=left,open=false,powered=false": {
-      "model": "minecraft:block/oak_bark_vertical_thin_slab"
-    },
-    "facing=east,half=lower,hinge=left,open=false,powered=false": {
-      "model": "minecraft:block/oak_bark_vertical_thin_slab",
-      "y": 90
-    },
-	"facing=south,half=lower,hinge=left,open=false,powered=false": {
-      "model": "minecraft:block/oak_bark_vertical_thin_slab",
-      "y": 180
-    },
-    "facing=west,half=lower,hinge=left,open=false,powered=false": {
-      "model": "minecraft:block/oak_bark_vertical_thin_slab",
-      "y": 270
-    },
-    "facing=north,half=lower,hinge=left,open=true,powered=false": {
-      "model": "minecraft:block/beech_bark_vertical_thin_slab",
-      "y": 90
-    },
-    "facing=east,half=lower,hinge=left,open=true,powered=false": {
-      "model": "minecraft:block/beech_bark_vertical_thin_slab",
-      "y": 180
-    },
-    "facing=south,half=lower,hinge=left,open=true,powered=false": {
-      "model": "minecraft:block/beech_bark_vertical_thin_slab",
-      "y": 270
-    },
-    "facing=west,half=lower,hinge=left,open=true,powered=false": {
-      "model": "minecraft:block/beech_bark_vertical_thin_slab"
-    },
-    "facing=north,half=lower,hinge=right,open=false,powered=false": {
-      "model": "minecraft:block/maple_bark_vertical_thin_slab"
-    },
-	"facing=east,half=lower,hinge=right,open=false,powered=false": {
-      "model": "minecraft:block/maple_bark_vertical_thin_slab",
-      "y": 90
-    },
-    "facing=south,half=lower,hinge=right,open=false,powered=false": {
-      "model": "minecraft:block/maple_bark_vertical_thin_slab",
-      "y": 180
-    },
-	"facing=west,half=lower,hinge=right,open=false,powered=false": {
-      "model": "minecraft:block/maple_bark_vertical_thin_slab",
-      "y": 270
-    },
-	"facing=north,half=lower,hinge=right,open=true,powered=false": {
-      "model": "minecraft:block/pine_bark_vertical_thin_slab",
-      "y": 270
-    },
-	"facing=east,half=lower,hinge=right,open=true,powered=false": {
-      "model": "minecraft:block/pine_bark_vertical_thin_slab"
-    },
-	"facing=south,half=lower,hinge=right,open=true,powered=false": {
-      "model": "minecraft:block/pine_bark_vertical_thin_slab",
-      "y": 90
-    },
-	"facing=west,half=lower,hinge=right,open=true,powered=false": {
-      "model": "minecraft:block/pine_bark_vertical_thin_slab",
-      "y": 180
-    },
-	"facing=north,half=upper,hinge=left,open=false,powered=false": {
-      "model": "minecraft:block/chestnut_bark_vertical_thin_slab"
-    },
-    "facing=east,half=upper,hinge=left,open=false,powered=false": {
-      "model": "minecraft:block/chestnut_bark_vertical_thin_slab",
-      "y": 90
-    },
-	"facing=south,half=upper,hinge=left,open=false,powered=false": {
-      "model": "minecraft:block/chestnut_bark_vertical_thin_slab",
-      "y": 180
-    },
-    "facing=west,half=upper,hinge=left,open=false,powered=false": {
-      "model": "minecraft:block/chestnut_bark_vertical_thin_slab",
-      "y": 270
-    },
-    "facing=north,half=upper,hinge=left,open=true,powered=false": {
-      "model": "minecraft:block/birch_bark_vertical_thin_slab",
-      "y": 90
-    },
-    "facing=east,half=upper,hinge=left,open=true,powered=false": {
-      "model": "minecraft:block/birch_bark_vertical_thin_slab",
-      "y": 180
-    },
-    "facing=south,half=upper,hinge=left,open=true,powered=false": {
-      "model": "minecraft:block/birch_bark_vertical_thin_slab",
-      "y": 270
-    },
-    "facing=west,half=upper,hinge=left,open=true,powered=false": {
-      "model": "minecraft:block/birch_bark_vertical_thin_slab"
-    },
-    "facing=north,half=upper,hinge=right,open=false,powered=false": {
-      "model": "minecraft:block/poplar_bark_vertical_thin_slab"
-    },
-	"facing=east,half=upper,hinge=right,open=false,powered=false": {
-      "model": "minecraft:block/poplar_bark_vertical_thin_slab",
-      "y": 90
-    },
-    "facing=south,half=upper,hinge=right,open=false,powered=false": {
-      "model": "minecraft:block/poplar_bark_vertical_thin_slab",
-      "y": 180
-    },
-	"facing=west,half=upper,hinge=right,open=false,powered=false": {
-      "model": "minecraft:block/poplar_bark_vertical_thin_slab",
-      "y": 270
-    },
-	"facing=north,half=upper,hinge=right,open=true,powered=false": {
-      "model": "minecraft:block/ash_bark_vertical_thin_slab",
-      "y": 270
-    },
-	"facing=east,half=upper,hinge=right,open=true,powered=false": {
-      "model": "minecraft:block/ash_bark_vertical_thin_slab"
-    },
-	"facing=south,half=upper,hinge=right,open=true,powered=false": {
-      "model": "minecraft:block/ash_bark_vertical_thin_slab",
-      "y": 90
-    },
-	"facing=west,half=upper,hinge=right,open=true,powered=false": {
-      "model": "minecraft:block/ash_bark_vertical_thin_slab",
-      "y": 180
-    },
-    "facing=north,half=lower,hinge=left,open=false,powered=true": {
-      "model": "minecraft:block/whitebeam_bark_vertical_thin_slab"
-    },
-    "facing=east,half=lower,hinge=left,open=false,powered=true": {
-      "model": "minecraft:block/whitebeam_bark_vertical_thin_slab",
-      "y": 90
-    },
-	"facing=south,half=lower,hinge=left,open=false,powered=true": {
-      "model": "minecraft:block/whitebeam_bark_vertical_thin_slab",
-      "y": 180
-    },
-    "facing=west,half=lower,hinge=left,open=false,powered=true": {
-      "model": "minecraft:block/whitebeam_bark_vertical_thin_slab",
-      "y": 270
-    },
-    "facing=north,half=lower,hinge=left,open=true,powered=true": {
-      "model": "minecraft:block/gray_pine_bark_vertical_thin_slab",
-      "y": 90
-    },
-    "facing=east,half=lower,hinge=left,open=true,powered=true": {
-      "model": "minecraft:block/gray_pine_bark_vertical_thin_slab",
-      "y": 180
-    },
-    "facing=south,half=lower,hinge=left,open=true,powered=true": {
-      "model": "minecraft:block/gray_pine_bark_vertical_thin_slab",
-      "y": 270
-    },
-    "facing=west,half=lower,hinge=left,open=true,powered=true": {
-      "model": "minecraft:block/gray_pine_bark_vertical_thin_slab"
-    },
-    "facing=north,half=lower,hinge=right,open=false,powered=true": {
-      "model": "minecraft:block/elm_bark_vertical_thin_slab"
-    },
-	"facing=east,half=lower,hinge=right,open=false,powered=true": {
-      "model": "minecraft:block/elm_bark_vertical_thin_slab",
-      "y": 90
-    },
-    "facing=south,half=lower,hinge=right,open=false,powered=true": {
-      "model": "minecraft:block/elm_bark_vertical_thin_slab",
-      "y": 180
-    },
-	"facing=west,half=lower,hinge=right,open=false,powered=true": {
-      "model": "minecraft:block/elm_bark_vertical_thin_slab",
-      "y": 270
-    },
-	"facing=north,half=lower,hinge=right,open=true,powered=true": {
-      "model": "minecraft:block/larch_bark_vertical_thin_slab",
-      "y": 270
-    },
-	"facing=east,half=lower,hinge=right,open=true,powered=true": {
-      "model": "minecraft:block/larch_bark_vertical_thin_slab"
-    },
-	"facing=south,half=lower,hinge=right,open=true,powered=true": {
-      "model": "minecraft:block/larch_bark_vertical_thin_slab",
-      "y": 90
-    },
-	"facing=west,half=lower,hinge=right,open=true,powered=true": {
-      "model": "minecraft:block/larch_bark_vertical_thin_slab",
-      "y": 180
-    },
-	"facing=north,half=upper,hinge=left,open=false,powered=true": {
-      "model": "minecraft:block/spruce_bark_vertical_thin_slab"
-    },
-    "facing=east,half=upper,hinge=left,open=false,powered=true": {
-      "model": "minecraft:block/spruce_bark_vertical_thin_slab",
-      "y": 90
-    },
-	"facing=south,half=upper,hinge=left,open=false,powered=true": {
-      "model": "minecraft:block/spruce_bark_vertical_thin_slab",
-      "y": 180
-    },
-    "facing=west,half=upper,hinge=left,open=false,powered=true": {
-      "model": "minecraft:block/spruce_bark_vertical_thin_slab",
-      "y": 270
-    },
+    "facing=north,half=lower,hinge=left,open=false,powered=false": [
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab"},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_2"},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_3"},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_4"},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_5"},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_6"}
+    ],
+    "facing=east,half=lower,hinge=left,open=false,powered=false": [
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab", "y": 90},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_2", "y": 90},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_3", "y": 90},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_4", "y": 90},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_5", "y": 90},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_6", "y": 90}
+    ],
+	"facing=south,half=lower,hinge=left,open=false,powered=false": [
+	  {"model": "minecraft:block/oak_bark_vertical_thin_slab", "y": 180},
+	  {"model": "minecraft:block/oak_bark_vertical_thin_slab_2", "y": 180},
+	  {"model": "minecraft:block/oak_bark_vertical_thin_slab_3", "y": 180},
+	  {"model": "minecraft:block/oak_bark_vertical_thin_slab_4", "y": 180},
+	  {"model": "minecraft:block/oak_bark_vertical_thin_slab_5", "y": 180},
+	  {"model": "minecraft:block/oak_bark_vertical_thin_slab_6", "y": 180}
+	],
+    "facing=west,half=lower,hinge=left,open=false,powered=false": [
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab", "y": 270},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_2", "y": 270},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_3", "y": 270},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_4", "y": 270},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_5", "y": 270},
+      {"model": "minecraft:block/oak_bark_vertical_thin_slab_6", "y": 270}
+    ],
+    "facing=north,half=lower,hinge=left,open=true,powered=false": [
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab", "y": 90},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_2", "y": 90},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_3", "y": 90},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_4", "y": 90},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_5", "y": 90}
+    ],
+    "facing=east,half=lower,hinge=left,open=true,powered=false": [
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab", "y": 180},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_2", "y": 180},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_3", "y": 180},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_4", "y": 180},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_5", "y": 180}
+    ],
+    "facing=south,half=lower,hinge=left,open=true,powered=false": [
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab", "y": 270},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_2", "y": 270},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_3", "y": 270},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_4", "y": 270},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_5", "y": 270}
+    ],
+    "facing=west,half=lower,hinge=left,open=true,powered=false": [
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab"},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_2"},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_3"},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_4"},
+      {"model": "minecraft:block/beech_bark_vertical_thin_slab_5"}
+    ],
+    "facing=north,half=lower,hinge=right,open=false,powered=false": [
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab"},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_2"},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_3"},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_4"},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_5"},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_6"},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_7"},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_8"},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_9"}
+    ],
+	"facing=east,half=lower,hinge=right,open=false,powered=false": [
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab", "y": 90},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_2", "y": 90},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_3", "y": 90},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_4", "y": 90},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_5", "y": 90},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_6", "y": 90},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_7", "y": 90},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_8", "y": 90},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_9", "y": 90}
+	],
+    "facing=south,half=lower,hinge=right,open=false,powered=false": [
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab", "y": 180},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_2", "y": 180},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_3", "y": 180},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_4", "y": 180},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_5", "y": 180},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_6", "y": 180},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_7", "y": 180},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_8", "y": 180},
+      {"model": "minecraft:block/maple_bark_vertical_thin_slab_9", "y": 180}
+    ],
+	"facing=west,half=lower,hinge=right,open=false,powered=false": [
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab", "y": 270},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_2", "y": 270},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_3", "y": 270},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_4", "y": 270},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_5", "y": 270},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_6", "y": 270},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_7", "y": 270},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_8", "y": 270},
+	  {"model": "minecraft:block/maple_bark_vertical_thin_slab_9", "y": 270}
+	],
+	"facing=north,half=lower,hinge=right,open=true,powered=false": [
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab", "y": 270},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_2", "y": 270},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_3", "y": 270},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_4", "y": 270},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_5", "y": 270},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_6", "y": 270},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_7", "y": 270},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_8", "y": 270}
+	],
+	"facing=east,half=lower,hinge=right,open=true,powered=false": [
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab"},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_2"},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_3"},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_4"},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_5"},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_6"},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_7"},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_8"}
+	],
+	"facing=south,half=lower,hinge=right,open=true,powered=false": [
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab", "y": 90},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_2", "y": 90},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_3", "y": 90},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_4", "y": 90},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_5", "y": 90},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_6", "y": 90},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_7", "y": 90},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_8", "y": 90}
+	],
+	"facing=west,half=lower,hinge=right,open=true,powered=false": [
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab", "y": 180},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_2", "y": 180},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_3", "y": 180},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_4", "y": 180},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_5", "y": 180},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_6", "y": 180},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_7", "y": 180},
+	  {"model": "minecraft:block/pine_bark_vertical_thin_slab_8", "y": 180}
+	],
+	"facing=north,half=upper,hinge=left,open=false,powered=false": [
+	  {"model": "minecraft:block/chestnut_bark_vertical_thin_slab"},
+	  {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_2"},
+	  {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_3"},
+	  {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_4"},
+	  {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_5"},
+	  {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_6"}
+	],
+    "facing=east,half=upper,hinge=left,open=false,powered=false": [
+      {"model": "minecraft:block/chestnut_bark_vertical_thin_slab", "y": 90},
+      {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_2", "y": 90},
+      {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_3", "y": 90},
+      {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_4", "y": 90},
+      {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_5", "y": 90},
+      {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_6", "y": 90}
+    ],
+	"facing=south,half=upper,hinge=left,open=false,powered=false": [
+	  {"model": "minecraft:block/chestnut_bark_vertical_thin_slab", "y": 180},
+	  {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_2", "y": 180},
+	  {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_3", "y": 180},
+	  {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_4", "y": 180},
+	  {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_5", "y": 180},
+	  {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_6", "y": 180}
+	],
+    "facing=west,half=upper,hinge=left,open=false,powered=false": [
+      {"model": "minecraft:block/chestnut_bark_vertical_thin_slab", "y": 270},
+      {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_2", "y": 270},
+      {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_3", "y": 270},
+      {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_4", "y": 270},
+      {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_5", "y": 270},
+      {"model": "minecraft:block/chestnut_bark_vertical_thin_slab_6", "y": 270}
+    ],
+    "facing=north,half=upper,hinge=left,open=true,powered=false": [
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab", "y": 90},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_2", "y": 90},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_3", "y": 90},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_4", "y": 90},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_5", "y": 90},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_6", "y": 90}
+    ],
+    "facing=east,half=upper,hinge=left,open=true,powered=false": [
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab", "y": 180},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_2", "y": 180},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_3", "y": 180},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_4", "y": 180},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_5", "y": 180},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_6", "y": 180}
+    ],
+    "facing=south,half=upper,hinge=left,open=true,powered=false": [
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab", "y": 270},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_2", "y": 270},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_3", "y": 270},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_4", "y": 270},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_5", "y": 270},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_6", "y": 270}
+    ],
+    "facing=west,half=upper,hinge=left,open=true,powered=false": [
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab"},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_2"},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_3"},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_4"},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_5"},
+      {"model": "minecraft:block/birch_bark_vertical_thin_slab_6"}
+    ],
+    "facing=north,half=upper,hinge=right,open=false,powered=false": [
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab"},
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab_2"},
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab_3"},
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab_4"},
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab_5"},
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab_6"},
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab_7"},
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab_8"}
+    ],
+	"facing=east,half=upper,hinge=right,open=false,powered=false": [
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab", "y": 90},
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab_2", "y": 90},
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab_3", "y": 90},
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab_4", "y": 90},
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab_5", "y": 90},
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab_6", "y": 90},
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab_7", "y": 90},
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab_8", "y": 90}
+	],
+    "facing=south,half=upper,hinge=right,open=false,powered=false": [
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab", "y": 180},
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab_2", "y": 180},
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab_3", "y": 180},
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab_4", "y": 180},
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab_5", "y": 180},
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab_6", "y": 180},
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab_7", "y": 180},
+      {"model": "minecraft:block/poplar_bark_vertical_thin_slab_8", "y": 180}
+    ],
+	"facing=west,half=upper,hinge=right,open=false,powered=false": [
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab", "y": 270},
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab_2", "y": 270},
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab_3", "y": 270},
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab_4", "y": 270},
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab_5", "y": 270},
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab_6", "y": 270},
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab_7", "y": 270},
+	  {"model": "minecraft:block/poplar_bark_vertical_thin_slab_8", "y": 270}
+	],
+	"facing=north,half=upper,hinge=right,open=true,powered=false": [
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab", "y": 270},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_2", "y": 270},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_3", "y": 270},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_4", "y": 270},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_5", "y": 270},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_6", "y": 270}
+	],
+	"facing=east,half=upper,hinge=right,open=true,powered=false": [
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab"},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_2"},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_3"},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_4"},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_5"},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_6"}
+	],
+	"facing=south,half=upper,hinge=right,open=true,powered=false": [
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab", "y": 90},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_2", "y": 90},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_3", "y": 90},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_4", "y": 90},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_5", "y": 90},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_6", "y": 90}
+	],
+	"facing=west,half=upper,hinge=right,open=true,powered=false": [
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab", "y": 180},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_2", "y": 180},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_3", "y": 180},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_4", "y": 180},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_5", "y": 180},
+	  {"model": "minecraft:block/ash_bark_vertical_thin_slab_6", "y": 180}
+	],
+    "facing=north,half=lower,hinge=left,open=false,powered=true": [
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab"},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_2"},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_3"},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_4"},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_5"},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_6"},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_7"},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_8"},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_9"},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_10"}
+    ],
+    "facing=east,half=lower,hinge=left,open=false,powered=true": [
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab", "y": 90},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_2", "y": 90},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_3", "y": 90},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_4", "y": 90},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_5", "y": 90},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_6", "y": 90},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_7", "y": 90},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_8", "y": 90},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_9", "y": 90},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_10", "y": 90}
+    ],
+	"facing=south,half=lower,hinge=left,open=false,powered=true": [
+	  {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab", "y": 180},
+	  {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_2", "y": 180},
+	  {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_3", "y": 180},
+	  {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_4", "y": 180},
+	  {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_5", "y": 180},
+	  {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_6", "y": 180},
+	  {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_7", "y": 180},
+	  {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_8", "y": 180},
+	  {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_9", "y": 180},
+	  {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_10", "y": 180}
+	],
+    "facing=west,half=lower,hinge=left,open=false,powered=true": [
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab", "y": 270},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_2", "y": 270},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_3", "y": 270},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_4", "y": 270},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_5", "y": 270},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_6", "y": 270},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_7", "y": 270},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_8", "y": 270},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_9", "y": 270},
+      {"model": "minecraft:block/whitebeam_bark_vertical_thin_slab_10", "y": 270}
+    ],
+    "facing=north,half=lower,hinge=left,open=true,powered=true": [
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab", "y": 90},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_2", "y": 90},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_3", "y": 90},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_4", "y": 90},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_5", "y": 90}
+    ],
+    "facing=east,half=lower,hinge=left,open=true,powered=true": [
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab", "y": 180},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_2", "y": 180},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_3", "y": 180},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_4", "y": 180},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_5", "y": 180}
+    ],
+    "facing=south,half=lower,hinge=left,open=true,powered=true": [
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab", "y": 270},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_2", "y": 270},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_3", "y": 270},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_4", "y": 270},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_5", "y": 270}
+    ],
+    "facing=west,half=lower,hinge=left,open=true,powered=true": [
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab"},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_2"},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_3"},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_4"},
+      {"model": "minecraft:block/gray_pine_bark_vertical_thin_slab_5"}
+    ],
+    "facing=north,half=lower,hinge=right,open=false,powered=true": [
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab"},
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab_2"},
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab_3"},
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab_4"},
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab_5"},
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab_6"},
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab_7"},
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab_8"}
+    ],
+	"facing=east,half=lower,hinge=right,open=false,powered=true": [
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab", "y": 90},
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab_2", "y": 90},
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab_3", "y": 90},
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab_4", "y": 90},
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab_5", "y": 90},
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab_6", "y": 90},
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab_7", "y": 90},
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab_8", "y": 90}
+	],
+    "facing=south,half=lower,hinge=right,open=false,powered=true": [
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab", "y": 180},
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab_2", "y": 180},
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab_3", "y": 180},
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab_4", "y": 180},
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab_5", "y": 180},
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab_6", "y": 180},
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab_7", "y": 180},
+      {"model": "minecraft:block/elm_bark_vertical_thin_slab_8", "y": 180}
+    ],
+	"facing=west,half=lower,hinge=right,open=false,powered=true": [
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab", "y": 270},
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab_2", "y": 270},
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab_3", "y": 270},
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab_4", "y": 270},
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab_5", "y": 270},
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab_6", "y": 270},
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab_7", "y": 270},
+	  {"model": "minecraft:block/elm_bark_vertical_thin_slab_8", "y": 270}
+	],
+	"facing=north,half=lower,hinge=right,open=true,powered=true": [
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab", "y": 270},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_2", "y": 270},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_3", "y": 270},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_4", "y": 270},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_5", "y": 270},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_6", "y": 270}
+	],
+	"facing=east,half=lower,hinge=right,open=true,powered=true": [
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab"},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_2"},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_3"},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_4"},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_5"},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_6"}
+	],
+	"facing=south,half=lower,hinge=right,open=true,powered=true": [
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab", "y": 90},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_2", "y": 90},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_3", "y": 90},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_4", "y": 90},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_5", "y": 90},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_6", "y": 90}
+	],
+	"facing=west,half=lower,hinge=right,open=true,powered=true": [
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab", "y": 180},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_2", "y": 180},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_3", "y": 180},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_4", "y": 180},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_5", "y": 180},
+	  {"model": "minecraft:block/larch_bark_vertical_thin_slab_6", "y": 180}
+	],
+	"facing=north,half=upper,hinge=left,open=false,powered=true": [
+	  {"model": "minecraft:block/spruce_bark_vertical_thin_slab"},
+	  {"model": "minecraft:block/spruce_bark_vertical_thin_slab_2"},
+	  {"model": "minecraft:block/spruce_bark_vertical_thin_slab_3"},
+	  {"model": "minecraft:block/spruce_bark_vertical_thin_slab_4"},
+	  {"model": "minecraft:block/spruce_bark_vertical_thin_slab_5"},
+	  {"model": "minecraft:block/spruce_bark_vertical_thin_slab_6"},
+	  {"model": "minecraft:block/spruce_bark_vertical_thin_slab_7"}
+	],
+    "facing=east,half=upper,hinge=left,open=false,powered=true": [
+      {"model": "minecraft:block/spruce_bark_vertical_thin_slab", "y": 90},
+      {"model": "minecraft:block/spruce_bark_vertical_thin_slab_2", "y": 90},
+      {"model": "minecraft:block/spruce_bark_vertical_thin_slab_3", "y": 90},
+      {"model": "minecraft:block/spruce_bark_vertical_thin_slab_4", "y": 90},
+      {"model": "minecraft:block/spruce_bark_vertical_thin_slab_5", "y": 90},
+      {"model": "minecraft:block/spruce_bark_vertical_thin_slab_6", "y": 90},
+      {"model": "minecraft:block/spruce_bark_vertical_thin_slab_7", "y": 90}
+    ],
+	"facing=south,half=upper,hinge=left,open=false,powered=true": [
+	  {"model": "minecraft:block/spruce_bark_vertical_thin_slab", "y": 180},
+	  {"model": "minecraft:block/spruce_bark_vertical_thin_slab_2", "y": 180},
+	  {"model": "minecraft:block/spruce_bark_vertical_thin_slab_3", "y": 180},
+	  {"model": "minecraft:block/spruce_bark_vertical_thin_slab_4", "y": 180},
+	  {"model": "minecraft:block/spruce_bark_vertical_thin_slab_5", "y": 180},
+	  {"model": "minecraft:block/spruce_bark_vertical_thin_slab_6", "y": 180},
+	  {"model": "minecraft:block/spruce_bark_vertical_thin_slab_7", "y": 180}
+	],
+    "facing=west,half=upper,hinge=left,open=false,powered=true": [
+      {"model": "minecraft:block/spruce_bark_vertical_thin_slab", "y": 270},
+      {"model": "minecraft:block/spruce_bark_vertical_thin_slab_2", "y": 270},
+      {"model": "minecraft:block/spruce_bark_vertical_thin_slab_3", "y": 270},
+      {"model": "minecraft:block/spruce_bark_vertical_thin_slab_4", "y": 270},
+      {"model": "minecraft:block/spruce_bark_vertical_thin_slab_5", "y": 270},
+      {"model": "minecraft:block/spruce_bark_vertical_thin_slab_6", "y": 270},
+      {"model": "minecraft:block/spruce_bark_vertical_thin_slab_7", "y": 270}
+    ],
     "facing=north,half=upper,hinge=left,open=true,powered=true": [
 	  { "model": "mcme:block/pine_leaves_dark_vertical_slab_4"},
 	  { "model": "mcme:block/pine_leaves_dark_vertical_slab_4_2"},

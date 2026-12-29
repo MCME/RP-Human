@@ -1,6 +1,41 @@
 {
-  "parent": "special-model-loader:builtin/obj",
-  "particle": "mcme:block/stripped_oak_log_composite_extended",
-  "flip_v": true,
-  "model": "mcme:models/block/tripod_campfire.obj"
+  "textures": {"0": "mcme:block/stripped_oak_log_composite_extended", "particle": "mcme:block/stripped_oak_log_composite_extended"},
+  "elements": [
+    {"name": "cube", "from": [7, -16, 11.11571], "to": [9, 24, 13.11571], "rotation": {"angle": -17.25, "axis": "x", "origin": [8, 3.07269, 18.22922]},
+      "faces": {
+        "north": {"uv": [7, 7.2, 7.4, 15.2], "texture": "#0"},
+        "east": {"uv": [8.2, 7.2, 8.6, 15.2], "texture": "#0"},
+        "south": {"uv": [7.8, 7.2, 8.2, 15.2], "texture": "#0"},
+        "west": {"uv": [7.4, 7.2, 7.8, 15.2], "texture": "#0"},
+        "up": {"uv": [7, 7.2, 7.4, 7.6], "texture": "#0"},
+        "down": {"uv": [7, 7.2, 7.4, 7.6], "texture": "#0"}
+      }},
+    {"name": "cube", "from": [10.12976, -16, 1.36711], "to": [12.12976, 25, 3.36711], "rotation": {"x": 15.65724, "y": 19.06025, "z": 23.71353, "origin": [16.46053, 3.33654, 0.67529]},
+      "faces": {
+        "west": {"uv": [7, 7.2, 7.4, 15.4], "texture": "#0"},
+        "north": {"uv": [8.4, 7.2, 8.8, 15.4], "texture": "#0"},
+        "east": {"uv": [7.4, 7.2, 7.8, 15.4], "texture": "#0"},
+        "south": {"uv": [8, 7.2, 8.4, 15.4], "texture": "#0"},
+        "up": {"uv": [7.4, 7.6, 7, 7.2], "rotation": 90, "texture": "#0"},
+        "down": {"uv": [7, 7.2, 7.4, 7.6], "rotation": 90, "texture": "#0"}
+      }},
+    {"name": "cube", "from": [2.78695, 0.69331, -15.92211], "to": [4.78695, 2.69331, 24.07789], "rotation": {"x": -74.5088, "y": -19.00317, "z": -23.971, "origin": [3.78695, 1.69331, 4.07789]},
+      "faces": {
+        "east": {"uv": [7.4, 15.2, 7, 7.2], "rotation": 90, "texture": "#0"},
+        "down": {"uv": [8.4, 7.2, 8.8, 15.2], "texture": "#0"},
+        "west": {"uv": [8, 7.4, 8.4, 15.4], "rotation": 90, "texture": "#0"},
+        "up": {"uv": [8, 15, 7.6, 7], "texture": "#0"},
+        "south": {"uv": [7, 7.2, 7.4, 7.6], "rotation": 90, "texture": "#0"},
+        "north": {"uv": [7, 7.2, 7.4, 7.6], "rotation": 90, "texture": "#0"}
+      }},
+    {"name": "cube", "from": [6, 13.75, 6], "to": [10, 15.75, 10],
+      "faces": {
+        "north": {"uv": [14.4, 14.8, 15.2, 15.2], "texture": "#0"},
+        "east": {"uv": [14.4, 14.6, 15.2, 14.2], "texture": "#0"},
+        "south": {"uv": [13.6, 14.6, 14.4, 14.2], "texture": "#0"},
+        "west": {"uv": [12.8, 14.6, 13.6, 14.2], "texture": "#0"},
+        "up": {"uv": [11.8, 14, 12.6, 14.8], "texture": "#0"},
+        "down": {"uv": [11.8, 14, 12.6, 14.8], "texture": "#0"}
+      }}
+  ]
 }

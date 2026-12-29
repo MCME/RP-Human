@@ -1,13 +1,23 @@
 {
   "variants": {
-    "type=bottom": {
-      "model": "minecraft:block/larch_slab"
-    },
+    "type=bottom": [
+      {"model": "minecraft:block/larch_slab"},
+      {"model": "minecraft:block/larch_slab_2"},
+      {"model": "minecraft:block/larch_slab_3"},
+      {"model": "minecraft:block/larch_slab_4"},
+      {"model": "minecraft:block/larch_slab_5"},
+      {"model": "minecraft:block/larch_slab_6"}
+    ],
     "type=double": {
       "model": "minecraft:block/white_tile"
     },
-    "type=top": {
-      "model": "minecraft:block/larch_slab_top"
-    }
+    "type=top": [
+      {"model": "minecraft:block/larch_slab_top"},
+      {"model": "minecraft:block/larch_slab_top_2"},
+      {"model": "minecraft:block/larch_slab_top_3"},
+      {"model": "minecraft:block/larch_slab_top_4"},
+      {"model": "minecraft:block/larch_slab_top_5"},
+      {"model": "minecraft:block/larch_slab_top_6"}
+    ]
   }
 }

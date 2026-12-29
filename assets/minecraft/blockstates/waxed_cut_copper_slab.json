@@ -1,13 +1,23 @@
 {
   "variants": {
-    "type=bottom": {
-      "model": "minecraft:block/ash_slab"
-    },
+    "type=bottom": [
+      {"model": "minecraft:block/ash_slab"},
+      {"model": "minecraft:block/ash_slab_2"},
+      {"model": "minecraft:block/ash_slab_3"},
+      {"model": "minecraft:block/ash_slab_4"},
+      {"model": "minecraft:block/ash_slab_5"},
+      {"model": "minecraft:block/ash_slab_6"}
+    ],
     "type=double": {
       "model": "minecraft:block/cut_copper"
     },
-    "type=top": {
-      "model": "minecraft:block/ash_slab_upper"
-    }
+    "type=top": [
+      {"model": "minecraft:block/ash_slab_upper"},
+      {"model": "minecraft:block/ash_slab_upper_2"},
+      {"model": "minecraft:block/ash_slab_upper_3"},
+      {"model": "minecraft:block/ash_slab_upper_4"},
+      {"model": "minecraft:block/ash_slab_upper_5"},
+      {"model": "minecraft:block/ash_slab_upper_6"}
+    ]
   }
 }

@@ -12,7 +12,7 @@
 			"to": [5.9, 32, 28],
 			"shade": false,
 			"shade_direction_override": "up",
-			"rotation": {"angle": -22.5, "axis": "y", "origin": [7.9, 8, 8], "rescale": true},
+			"rotation": {"origin": [7.9, 8, 8], "x": 0, "y": -22.5, "z": 0.51, "rescale": true},
 			"faces": {
 				"east": {"uv": [16, 0, 0, 16], "texture": "#0"},
 				"west": {"uv": [0, 0, 16, 16], "texture": "#0"}
@@ -24,7 +24,7 @@
 			"to": [28, 32, 6],
 			"shade": false,
 			"shade_direction_override": "up",
-			"rotation": {"angle": -22.5, "axis": "y", "origin": [8, 8, 8], "rescale": true},
+			"rotation": {"origin": [8, 8, 8], "x": 0.52, "y": -22.5, "z": 0, "rescale": true},
 			"faces": {
 				"north": {"uv": [0, 0, 16, 16], "texture": "#1"},
 				"south": {"uv": [16, 0, 0, 16], "texture": "#1"}

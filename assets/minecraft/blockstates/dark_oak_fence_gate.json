@@ -63,10 +63,11 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_sandstone_seamless",
-        "uvlock": true
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_sandstone_seamless", "uvlock": true},
+        {"model": "block/vertical_slab_double_slab_sandstone_seamless_2", "uvlock": true},
+        {"model": "block/vertical_slab_double_slab_sandstone_seamless_3", "uvlock": true}
+      ]
     },
     {
       "when": {
@@ -75,11 +76,11 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_sandstone_seamless",
-        "uvlock": true,
-        "y": 90
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_sandstone_seamless", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_double_slab_sandstone_seamless_2", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_double_slab_sandstone_seamless_3", "uvlock": true, "y": 90}
+      ]
     },
     {
       "when": {
@@ -88,11 +89,11 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_sandstone_seamless",
-        "uvlock": true,
-        "y": 180
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_sandstone_seamless", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_double_slab_sandstone_seamless_2", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_double_slab_sandstone_seamless_3", "uvlock": true, "y": 180}
+      ]
     },
     {
       "when": {
@@ -101,11 +102,11 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_sandstone_seamless",
-        "uvlock": true,
-        "y": 270
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_sandstone_seamless", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_double_slab_sandstone_seamless_2", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_double_slab_sandstone_seamless_3", "uvlock": true, "y": 270}
+      ]
     },
     {
       "when": {
@@ -114,10 +115,16 @@
         "open": "false",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_quartz_block",
-        "uvlock": true
-      }
+      "apply": [
+        {"model": "block/vertical_slab_quartz_block", "uvlock": true},
+        {"model": "block/vertical_slab_quartz_block_2", "uvlock": true},
+        {"model": "block/vertical_slab_quartz_block_3", "uvlock": true},
+        {"model": "block/vertical_slab_quartz_block_4", "uvlock": true},
+        {"model": "block/vertical_slab_quartz_block_5", "uvlock": true},
+        {"model": "block/vertical_slab_quartz_block_6", "uvlock": true},
+        {"model": "block/vertical_slab_quartz_block_7", "uvlock": true},
+        {"model": "block/vertical_slab_quartz_block_8", "uvlock": true}
+      ]
     },
     {
       "when": {
@@ -126,11 +133,16 @@
         "open": "false",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_quartz_block",
-        "uvlock": true,
-        "y": 90
-      }
+      "apply": [
+        {"model": "block/vertical_slab_quartz_block", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_quartz_block_2", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_quartz_block_3", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_quartz_block_4", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_quartz_block_5", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_quartz_block_6", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_quartz_block_7", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_quartz_block_8", "uvlock": true, "y": 90}
+      ]
     },
     {
       "when": {
@@ -139,11 +151,16 @@
         "open": "false",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_quartz_block",
-        "uvlock": true,
-        "y": 180
-      }
+      "apply": [
+        {"model": "block/vertical_slab_quartz_block", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_quartz_block_2", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_quartz_block_3", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_quartz_block_4", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_quartz_block_5", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_quartz_block_6", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_quartz_block_7", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_quartz_block_8", "uvlock": true, "y": 180}
+      ]
     },
     {
       "when": {
@@ -152,11 +169,16 @@
         "open": "false",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_quartz_block",
-        "uvlock": true,
-        "y": 270
-      }
+      "apply": [
+        {"model": "block/vertical_slab_quartz_block", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_quartz_block_2", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_quartz_block_3", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_quartz_block_4", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_quartz_block_5", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_quartz_block_6", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_quartz_block_7", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_quartz_block_8", "uvlock": true, "y": 270}
+      ]
     },
     {
       "when": {
@@ -165,10 +187,12 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_smooth_quartz",
-        "uvlock": true
-      }
+      "apply": [
+        {"model": "block/vertical_slab_smooth_quartz", "uvlock": true},
+        {"model": "block/vertical_slab_smooth_quartz_2", "uvlock": true},
+        {"model": "block/vertical_slab_smooth_quartz_3", "uvlock": true},
+        {"model": "block/vertical_slab_smooth_quartz_4", "uvlock": true}
+      ]
     },
     {
       "when": {
@@ -177,11 +201,12 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_smooth_quartz",
-        "uvlock": true,
-        "y": 90
-      }
+      "apply": [
+        {"model": "block/vertical_slab_smooth_quartz", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_smooth_quartz_2", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_smooth_quartz_3", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_smooth_quartz_4", "uvlock": true, "y": 90}
+      ]
     },
     {
       "when": {
@@ -190,11 +215,12 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_smooth_quartz",
-        "uvlock": true,
-        "y": 180
-      }
+      "apply": [
+        {"model": "block/vertical_slab_smooth_quartz", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_smooth_quartz_2", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_smooth_quartz_3", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_smooth_quartz_4", "uvlock": true, "y": 180}
+      ]
     },
     {
       "when": {
@@ -203,11 +229,12 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_smooth_quartz",
-        "uvlock": true,
-        "y": 270
-      }
+      "apply": [
+        {"model": "block/vertical_slab_smooth_quartz", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_smooth_quartz_2", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_smooth_quartz_3", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_smooth_quartz_4", "uvlock": true, "y": 270}
+      ]
     },
     {
       "when": {
@@ -268,10 +295,11 @@
         "open": "true",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_red_sandstone_seamless",
-        "uvlock": true
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_red_sandstone_seamless", "uvlock": true},
+        {"model": "block/vertical_slab_double_slab_red_sandstone_seamless_2", "uvlock": true},
+        {"model": "block/vertical_slab_double_slab_red_sandstone_seamless_3", "uvlock": true}
+      ]
     },
     {
       "when": {
@@ -280,11 +308,11 @@
         "open": "true",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_red_sandstone_seamless",
-        "uvlock": true,
-        "y": 90
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_red_sandstone_seamless", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_double_slab_red_sandstone_seamless_2", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_double_slab_red_sandstone_seamless_3", "uvlock": true, "y": 90}
+      ]
     },
     {
       "when": {
@@ -293,11 +321,11 @@
         "open": "true",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_red_sandstone_seamless",
-        "uvlock": true,
-        "y": 180
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_red_sandstone_seamless", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_double_slab_red_sandstone_seamless_2", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_double_slab_red_sandstone_seamless_3", "uvlock": true, "y": 180}
+      ]
     },
     {
       "when": {
@@ -306,11 +334,11 @@
         "open": "true",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_red_sandstone_seamless",
-        "uvlock": true,
-        "y": 270
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_red_sandstone_seamless", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_double_slab_red_sandstone_seamless_2", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_double_slab_red_sandstone_seamless_3", "uvlock": true, "y": 270}
+      ]
     },
     {
       "when": {
@@ -319,10 +347,12 @@
         "open": "false",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_end_stone",
-        "uvlock": true
-      }
+      "apply": [
+        {"model": "block/vertical_slab_end_stone", "uvlock": true},
+        {"model": "block/vertical_slab_end_stone_2", "uvlock": true},
+        {"model": "block/vertical_slab_end_stone_3", "uvlock": true},
+        {"model": "block/vertical_slab_end_stone_4", "uvlock": true}
+      ]
     },
     {
       "when": {
@@ -331,11 +361,12 @@
         "open": "false",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_end_stone",
-        "uvlock": true,
-        "y": 90
-      }
+      "apply": [
+        {"model": "block/vertical_slab_end_stone", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_end_stone_2", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_end_stone_3", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_end_stone_4", "uvlock": true, "y": 90}
+      ]
     },
     {
       "when": {
@@ -344,11 +375,12 @@
         "open": "false",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_end_stone",
-        "uvlock": true,
-        "y": 180
-      }
+      "apply": [
+        {"model": "block/vertical_slab_end_stone", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_end_stone_2", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_end_stone_3", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_end_stone_4", "uvlock": true, "y": 180}
+      ]
     },
     {
       "when": {
@@ -357,11 +389,12 @@
         "open": "false",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_end_stone",
-        "uvlock": true,
-        "y": 270
-      }
+      "apply": [
+        {"model": "block/vertical_slab_end_stone", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_end_stone_2", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_end_stone_3", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_end_stone_4", "uvlock": true, "y": 270}
+      ]
     },
     {
       "when": {
@@ -370,10 +403,11 @@
         "open": "true",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_sandstone_smooth",
-        "uvlock": true
-      }
+      "apply": [
+        {"model": "block/vertical_slab_sandstone_smooth", "uvlock": true},
+        {"model": "block/vertical_slab_sandstone_smooth_2", "uvlock": true},
+        {"model": "block/vertical_slab_sandstone_smooth_3", "uvlock": true}
+      ]
     },
     {
       "when": {
@@ -382,11 +416,11 @@
         "open": "true",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_sandstone_smooth",
-        "uvlock": true,
-        "y": 90
-      }
+      "apply": [
+        {"model": "block/vertical_slab_sandstone_smooth", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_sandstone_smooth_2", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_sandstone_smooth_3", "uvlock": true, "y": 90}
+      ]
     },
     {
       "when": {
@@ -395,11 +429,11 @@
         "open": "true",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_sandstone_smooth",
-        "uvlock": true,
-        "y": 180
-      }
+      "apply": [
+        {"model": "block/vertical_slab_sandstone_smooth", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_sandstone_smooth_2", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_sandstone_smooth_3", "uvlock": true, "y": 180}
+      ]
     },
     {
       "when": {
@@ -408,11 +442,11 @@
         "open": "true",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_sandstone_smooth",
-        "uvlock": true,
-        "y": 270
-      }
+      "apply": [
+        {"model": "block/vertical_slab_sandstone_smooth", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_sandstone_smooth_2", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_sandstone_smooth_3", "uvlock": true, "y": 270}
+      ]
     }
   ]
 }

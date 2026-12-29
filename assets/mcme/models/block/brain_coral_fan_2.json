@@ -1,6 +1,21 @@
 {
-  "parent": "special-model-loader:builtin/obj",
-  "particle": "mcme:block/brain_coral_fan_2",
-  "flip_v": true,
-  "model": "mcme:models/block/brain_coral_fan_2.obj"
+  "textures": {"0": "minecraft:block/brain_coral_fan_2", "particle": "mcme:block/brain_coral_fan_2"},
+  "elements": [
+    {"name": "cube", "from": [7.74991, 0.12485, 7.99985], "to": [25.19009, 0.12485, 25.44003], "rotation": {"x": 0.26308, "y": 0.00121, "z": -0.26307, "origin": [16.47, 0.12485, 16.71994]},
+      "faces": {
+        "up": {"uv": [8, 2.66667, 13.33333, 8], "rotation": 90, "texture": "#0"}
+      }},
+    {"name": "cube", "from": [-9.69009, 0.12485, 7.99985], "to": [7.75009, 0.12485, 25.44003], "rotation": {"x": 0.26308, "y": -0.00121, "z": 0.26307, "origin": [-0.97, 0.12485, 16.71994]},
+      "faces": {
+        "up": {"uv": [8, 8, 13.33333, 13.33333], "rotation": 90, "texture": "#0"}
+      }},
+    {"name": "cube", "from": [7.74991, 0.12485, -9.44015], "to": [25.19009, 0.12485, 8.00003], "rotation": {"x": -0.26308, "y": -0.00121, "z": -0.26307, "origin": [16.47, 0.12485, -0.72006]},
+      "faces": {
+        "up": {"uv": [2.66667, 2.66667, 8, 8], "rotation": 90, "texture": "#0"}
+      }},
+    {"name": "cube", "from": [-9.69009, 0.12485, -9.44015], "to": [7.75009, 0.12485, 8.00003], "rotation": {"x": -0.26308, "y": 0.00121, "z": 0.26307, "origin": [-0.97, 0.12485, -0.72006]},
+      "faces": {
+        "up": {"uv": [2.66667, 8, 8, 13.33333], "rotation": 90, "texture": "#0"}
+      }}
+  ]
 }

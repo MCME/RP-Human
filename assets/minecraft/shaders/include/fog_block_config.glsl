@@ -1,6 +1,6 @@
 // The fog's settings (fog_block.glsl): the fog blocks, thin and thick, and the
 // fog clouds. See fog_block.glsl for what they are. Paths of
-// the Dead's thin fog is much rarer, much thinner and greener than RP-Mordor's,
+// the Dead's thin fog is much rarer, and much thinner than RP-Mordor's,
 // whose values are noted where they differ.
 
 #define FOG_PIXEL (1.0 / 16.0)       // its pixels' size, in blocks, as a 16px texture's
@@ -30,7 +30,7 @@
 #define FOG_DRIFT 6                  // its wisps (0.32 a second)
 #define FOG_CHURN 2                  // how fast they change, against the drift
 
-#define FOG_COLOR vec3(0.66, 0.8, 0.66)    // a pale green, as the Dead's ghost blocks (Mordor: vec3(0.8, 0.81, 0.82))
+#define FOG_COLOR vec3(0.75, 0.75, 0.75)    // a neutral gray (Mordor: vec3(0.8, 0.81, 0.82))
 #define FOG_TINT 0.15                // how much it takes the sky's colour, 0 to 1
 #define FOG_OPEN 1.0                 // how much it is lit as if under the open sky, 0 to 1: at 1 it doesn't darken in the shade or underground, only at night and away from lamps
 #define FOG_CLEAR 1.5                // it thins out round the camera within this, in blocks

@@ -220,10 +220,13 @@
         "open": "false",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/birch_fence_gate_powered_closed",
-        "uvlock": true
-      }
+      "apply": [
+        {"model": "block/birch_fence_gate_powered_closed", "uvlock": true},
+        {"model": "block/birch_fence_gate_powered_closed_2", "uvlock": true},
+        {"model": "block/birch_fence_gate_powered_closed_3", "uvlock": true},
+        {"model": "block/birch_fence_gate_powered_closed_4", "uvlock": true},
+        {"model": "block/birch_fence_gate_powered_closed_5", "uvlock": true}
+      ]
     },
     {
       "when": {
@@ -232,11 +235,13 @@
         "open": "false",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/birch_fence_gate_powered_closed",
-        "uvlock": true,
-        "y": 90
-      }
+      "apply": [
+        {"model": "block/birch_fence_gate_powered_closed", "uvlock": true, "y": 90},
+        {"model": "block/birch_fence_gate_powered_closed_2", "uvlock": true, "y": 90},
+        {"model": "block/birch_fence_gate_powered_closed_3", "uvlock": true, "y": 90},
+        {"model": "block/birch_fence_gate_powered_closed_4", "uvlock": true, "y": 90},
+        {"model": "block/birch_fence_gate_powered_closed_5", "uvlock": true, "y": 90}
+      ]
     },
     {
       "when": {
@@ -245,11 +250,13 @@
         "open": "false",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/birch_fence_gate_powered_closed",
-        "uvlock": true,
-        "y": 180
-      }
+      "apply": [
+        {"model": "block/birch_fence_gate_powered_closed", "uvlock": true, "y": 180},
+        {"model": "block/birch_fence_gate_powered_closed_2", "uvlock": true, "y": 180},
+        {"model": "block/birch_fence_gate_powered_closed_3", "uvlock": true, "y": 180},
+        {"model": "block/birch_fence_gate_powered_closed_4", "uvlock": true, "y": 180},
+        {"model": "block/birch_fence_gate_powered_closed_5", "uvlock": true, "y": 180}
+      ]
     },
     {
       "when": {
@@ -258,11 +265,13 @@
         "open": "false",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/birch_fence_gate_powered_closed",
-        "uvlock": true,
-        "y": 270
-      }
+      "apply": [
+        {"model": "block/birch_fence_gate_powered_closed", "uvlock": true, "y": 270},
+        {"model": "block/birch_fence_gate_powered_closed_2", "uvlock": true, "y": 270},
+        {"model": "block/birch_fence_gate_powered_closed_3", "uvlock": true, "y": 270},
+        {"model": "block/birch_fence_gate_powered_closed_4", "uvlock": true, "y": 270},
+        {"model": "block/birch_fence_gate_powered_closed_5", "uvlock": true, "y": 270}
+      ]
     },
     {
       "when": {

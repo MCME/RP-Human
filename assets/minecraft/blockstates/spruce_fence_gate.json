@@ -63,10 +63,11 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_mossy_stone_brick",
-        "uvlock": true
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_mossy_stone_brick", "uvlock": true},
+        {"model": "block/vertical_slab_double_slab_mossy_stone_brick_2", "uvlock": true},
+        {"model": "block/vertical_slab_double_slab_mossy_stone_brick_3", "uvlock": true}
+      ]
     },
     {
       "when": {
@@ -75,11 +76,11 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_mossy_stone_brick",
-        "uvlock": true,
-        "y": 90
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_mossy_stone_brick", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_double_slab_mossy_stone_brick_2", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_double_slab_mossy_stone_brick_3", "uvlock": true, "y": 90}
+      ]
     },
     {
       "when": {
@@ -88,11 +89,11 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_mossy_stone_brick",
-        "uvlock": true,
-        "y": 180
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_mossy_stone_brick", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_double_slab_mossy_stone_brick_2", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_double_slab_mossy_stone_brick_3", "uvlock": true, "y": 180}
+      ]
     },
     {
       "when": {
@@ -101,11 +102,11 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_mossy_stone_brick",
-        "uvlock": true,
-        "y": 270
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_mossy_stone_brick", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_double_slab_mossy_stone_brick_2", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_double_slab_mossy_stone_brick_3", "uvlock": true, "y": 270}
+      ]
     },
     {
       "when": {
@@ -114,10 +115,13 @@
         "open": "false",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_stone_bricks",
-        "uvlock": true
-      }
+      "apply": [
+        {"model": "block/vertical_slab_stone_bricks", "uvlock": true},
+        {"model": "block/vertical_slab_stone_bricks_2", "uvlock": true},
+        {"model": "block/vertical_slab_stone_bricks_3", "uvlock": true},
+        {"model": "block/vertical_slab_stone_bricks_4", "uvlock": true},
+        {"model": "block/vertical_slab_stone_bricks_5", "uvlock": true}
+      ]
     },
     {
       "when": {
@@ -126,11 +130,13 @@
         "open": "false",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_stone_bricks",
-        "uvlock": true,
-        "y": 90
-      }
+      "apply": [
+        {"model": "block/vertical_slab_stone_bricks", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_stone_bricks_2", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_stone_bricks_3", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_stone_bricks_4", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_stone_bricks_5", "uvlock": true, "y": 90}
+      ]
     },
     {
       "when": {
@@ -139,11 +145,13 @@
         "open": "false",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_stone_bricks",
-        "uvlock": true,
-        "y": 180
-      }
+      "apply": [
+        {"model": "block/vertical_slab_stone_bricks", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_stone_bricks_2", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_stone_bricks_3", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_stone_bricks_4", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_stone_bricks_5", "uvlock": true, "y": 180}
+      ]
     },
     {
       "when": {
@@ -152,11 +160,13 @@
         "open": "false",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_stone_bricks",
-        "uvlock": true,
-        "y": 270
-      }
+      "apply": [
+        {"model": "block/vertical_slab_stone_bricks", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_stone_bricks_2", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_stone_bricks_3", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_stone_bricks_4", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_stone_bricks_5", "uvlock": true, "y": 270}
+      ]
     },
     {
       "when": {
@@ -165,10 +175,12 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_stonebrick_mossy",
-        "uvlock": true
-      }
+      "apply": [
+        {"model": "block/vertical_slab_stonebrick_mossy", "uvlock": true},
+        {"model": "block/vertical_slab_stonebrick_mossy_2", "uvlock": true},
+        {"model": "block/vertical_slab_stonebrick_mossy_3", "uvlock": true},
+        {"model": "block/vertical_slab_stonebrick_mossy_4", "uvlock": true}
+      ]
     },
     {
       "when": {
@@ -177,11 +189,12 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_stonebrick_mossy",
-        "uvlock": true,
-        "y": 90
-      }
+      "apply": [
+        {"model": "block/vertical_slab_stonebrick_mossy", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_stonebrick_mossy_2", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_stonebrick_mossy_3", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_stonebrick_mossy_4", "uvlock": true, "y": 90}
+      ]
     },
     {
       "when": {
@@ -190,11 +203,12 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_stonebrick_mossy",
-        "uvlock": true,
-        "y": 180
-      }
+      "apply": [
+        {"model": "block/vertical_slab_stonebrick_mossy", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_stonebrick_mossy_2", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_stonebrick_mossy_3", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_stonebrick_mossy_4", "uvlock": true, "y": 180}
+      ]
     },
     {
       "when": {
@@ -203,11 +217,12 @@
         "open": "true",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/vertical_slab_stonebrick_mossy",
-        "uvlock": true,
-        "y": 270
-      }
+      "apply": [
+        {"model": "block/vertical_slab_stonebrick_mossy", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_stonebrick_mossy_2", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_stonebrick_mossy_3", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_stonebrick_mossy_4", "uvlock": true, "y": 270}
+      ]
     },
     {
       "when": {
@@ -323,10 +338,13 @@
         "open": "false",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_stonebrick_seamless",
-        "uvlock": true
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless", "uvlock": true},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_2", "uvlock": true},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_3", "uvlock": true},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_4", "uvlock": true},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_5", "uvlock": true}
+      ]
     },
     {
       "when": {
@@ -335,11 +353,13 @@
         "open": "false",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_stonebrick_seamless",
-        "uvlock": true,
-        "y": 90
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_2", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_3", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_4", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_5", "uvlock": true, "y": 90}
+      ]
     },
     {
       "when": {
@@ -348,11 +368,13 @@
         "open": "false",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_stonebrick_seamless",
-        "uvlock": true,
-        "y": 180
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_2", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_3", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_4", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_5", "uvlock": true, "y": 180}
+      ]
     },
     {
       "when": {
@@ -361,11 +383,13 @@
         "open": "false",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_stonebrick_seamless",
-        "uvlock": true,
-        "y": 270
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_2", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_3", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_4", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_double_slab_stonebrick_seamless_5", "uvlock": true, "y": 270}
+      ]
     },
     {
       "when": {
@@ -374,10 +398,13 @@
         "open": "true",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_brick_seamless",
-        "uvlock": true
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_brick_seamless", "uvlock": true},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_2", "uvlock": true},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_3", "uvlock": true},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_4", "uvlock": true},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_5", "uvlock": true}
+      ]
     },
     {
       "when": {
@@ -386,11 +413,13 @@
         "open": "true",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_brick_seamless",
-        "uvlock": true,
-        "y": 90
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_brick_seamless", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_2", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_3", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_4", "uvlock": true, "y": 90},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_5", "uvlock": true, "y": 90}
+      ]
     },
     {
       "when": {
@@ -399,11 +428,13 @@
         "open": "true",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_brick_seamless",
-        "uvlock": true,
-        "y": 180
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_brick_seamless", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_2", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_3", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_4", "uvlock": true, "y": 180},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_5", "uvlock": true, "y": 180}
+      ]
     },
     {
       "when": {
@@ -412,11 +443,13 @@
         "open": "true",
         "powered": "true"
       },
-      "apply": {
-        "model": "block/vertical_slab_double_slab_brick_seamless",
-        "uvlock": true,
-        "y": 270
-      }
+      "apply": [
+        {"model": "block/vertical_slab_double_slab_brick_seamless", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_2", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_3", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_4", "uvlock": true, "y": 270},
+        {"model": "block/vertical_slab_double_slab_brick_seamless_5", "uvlock": true, "y": 270}
+      ]
     }
   ]
 }

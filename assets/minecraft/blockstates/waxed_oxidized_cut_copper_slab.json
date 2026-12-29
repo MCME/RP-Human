@@ -1,13 +1,23 @@
 {
   "variants": {
-    "type=bottom": {
-      "model": "minecraft:block/waxed_oxidized_cut_copper_slab"
-    },
+    "type=bottom": [
+      {"model": "minecraft:block/waxed_oxidized_cut_copper_slab"},
+      {"model": "minecraft:block/waxed_oxidized_cut_copper_slab_2"},
+      {"model": "minecraft:block/waxed_oxidized_cut_copper_slab_3"},
+      {"model": "minecraft:block/waxed_oxidized_cut_copper_slab_4"},
+      {"model": "minecraft:block/waxed_oxidized_cut_copper_slab_5"},
+      {"model": "minecraft:block/waxed_oxidized_cut_copper_slab_6"}
+    ],
     "type=double": {
       "model": "minecraft:block/oxidized_cut_copper"
     },
-    "type=top": {
-      "model": "minecraft:block/waxed_oxidized_cut_copper_slab_top"
-    }
+    "type=top": [
+      {"model": "minecraft:block/waxed_oxidized_cut_copper_slab_top"},
+      {"model": "minecraft:block/waxed_oxidized_cut_copper_slab_top_2"},
+      {"model": "minecraft:block/waxed_oxidized_cut_copper_slab_top_3"},
+      {"model": "minecraft:block/waxed_oxidized_cut_copper_slab_top_4"},
+      {"model": "minecraft:block/waxed_oxidized_cut_copper_slab_top_5"},
+      {"model": "minecraft:block/waxed_oxidized_cut_copper_slab_top_6"}
+    ]
   }
 }

@@ -1,16 +1,22 @@
 {
   "variants": {
-    "type=bottom": {
-      "model": "minecraft:block/waxed_exposed_cut_copper_slab"
-    },
+    "type=bottom": [
+      {"model": "minecraft:block/waxed_exposed_cut_copper_slab"},
+      {"model": "minecraft:block/waxed_exposed_cut_copper_slab_2"},
+      {"model": "minecraft:block/waxed_exposed_cut_copper_slab_3"},
+      {"model": "minecraft:block/waxed_exposed_cut_copper_slab_4"}
+    ],
     "type=double": [
 	{ "model": "minecraft:block/waxed_exposed_cut_copper" },
 	{ "model": "minecraft:block/waxed_exposed_cut_copper_2" },
 	{ "model": "minecraft:block/waxed_exposed_cut_copper_3" },
 	{ "model": "minecraft:block/waxed_exposed_cut_copper_4" }
 	],
-    "type=top": {
-      "model": "minecraft:block/waxed_exposed_cut_copper_slab", "x": 180
-    }
+    "type=top": [
+      {"model": "minecraft:block/waxed_exposed_cut_copper_slab", "x": 180},
+      {"model": "minecraft:block/waxed_exposed_cut_copper_slab_2", "x": 180},
+      {"model": "minecraft:block/waxed_exposed_cut_copper_slab_3", "x": 180},
+      {"model": "minecraft:block/waxed_exposed_cut_copper_slab_4", "x": 180}
+    ]
   }
 }

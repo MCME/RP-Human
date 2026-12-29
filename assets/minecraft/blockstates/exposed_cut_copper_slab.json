@@ -1,13 +1,23 @@
 {
   "variants": {
-    "type=bottom": {
-      "model": "minecraft:block/chestnut_slab"
-    },
+    "type=bottom": [
+      {"model": "minecraft:block/chestnut_slab"},
+      {"model": "minecraft:block/chestnut_slab_2"},
+      {"model": "minecraft:block/chestnut_slab_3"},
+      {"model": "minecraft:block/chestnut_slab_4"},
+      {"model": "minecraft:block/chestnut_slab_5"},
+      {"model": "minecraft:block/chestnut_slab_6"}
+    ],
     "type=double": {
       "model": "minecraft:block/exposed_cut_copper"
     },
-    "type=top": {
-      "model": "minecraft:block/chestnut_slab", "x": 180
-    }
+    "type=top": [
+      {"model": "minecraft:block/chestnut_slab", "x": 180},
+      {"model": "minecraft:block/chestnut_slab_2", "x": 180},
+      {"model": "minecraft:block/chestnut_slab_3", "x": 180},
+      {"model": "minecraft:block/chestnut_slab_4", "x": 180},
+      {"model": "minecraft:block/chestnut_slab_5", "x": 180},
+      {"model": "minecraft:block/chestnut_slab_6", "x": 180}
+    ]
   }
 }

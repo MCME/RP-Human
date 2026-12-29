@@ -1,7 +1,15 @@
 {
     "variants": {
         "type=double": { "model": "block/diorite" },
-        "type=top": { "model": "itemblock/upper_slab_diorite" },
+        "type=top": [
+          {"model": "itemblock/upper_slab_diorite"},
+          {"model": "itemblock/upper_slab_diorite_2"},
+          {"model": "itemblock/upper_slab_diorite_3"},
+          {"model": "itemblock/upper_slab_diorite_4"},
+          {"model": "itemblock/upper_slab_diorite_5"},
+          {"model": "itemblock/upper_slab_diorite_6"},
+          {"model": "itemblock/upper_slab_diorite_7"}
+        ],
         "type=bottom":[
 			{ "model": "block/diorite_slab" },
 			{ "model": "block/diorite_slab", "y": 90 },

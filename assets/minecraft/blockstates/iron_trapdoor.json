@@ -10,9 +10,14 @@
 	  {"model": "block/iron_trapdoor_bottom_s_4"},
 	  {"model": "block/iron_trapdoor_bottom_s_5"}
 	],
-    "facing\u003deast,half\u003dbottom,open\u003dfalse,powered=false": {
-      "model": "block/iron_trapdoor_bottom_e"
-    },
+    "facing\u003deast,half\u003dbottom,open\u003dfalse,powered=false": [
+      {"model": "block/iron_trapdoor_bottom_e"},
+      {"model": "block/iron_trapdoor_bottom_e_2"},
+      {"model": "block/iron_trapdoor_bottom_e_3"},
+      {"model": "block/iron_trapdoor_bottom_e_4"},
+      {"model": "block/iron_trapdoor_bottom_e_5"},
+      {"model": "block/iron_trapdoor_bottom_e_6"}
+    ],
     "facing\u003dwest,half\u003dbottom,open\u003dfalse,powered=false": [
 	  {"model": "block/iron_trapdoor_bottom_w"},
 	  {"model": "block/iron_trapdoor_bottom_w_2"},
@@ -30,9 +35,14 @@
 	  {"model": "block/iron_trapdoor_top_s_4"},
 	  {"model": "block/iron_trapdoor_top_s_5"}
 	],
-    "facing\u003deast,half\u003dtop,open\u003dfalse,powered=false": {
-      "model": "block/iron_trapdoor_top_e"
-    },
+    "facing\u003deast,half\u003dtop,open\u003dfalse,powered=false": [
+      {"model": "block/iron_trapdoor_top_e"},
+      {"model": "block/iron_trapdoor_top_e_2"},
+      {"model": "block/iron_trapdoor_top_e_3"},
+      {"model": "block/iron_trapdoor_top_e_4"},
+      {"model": "block/iron_trapdoor_top_e_5"},
+      {"model": "block/iron_trapdoor_top_e_6"}
+    ],
     "facing\u003dwest,half\u003dtop,open\u003dfalse,powered=false": [
 	  {"model": "block/iron_trapdoor_top_w"},
 	  {"model": "block/iron_trapdoor_top_w_2"},
@@ -100,9 +110,13 @@
 	{ "model": "block/trapdoor_double_slab_nether_brick_seamless_top_5", "x":180 },
 	{ "model": "block/trapdoor_double_slab_nether_brick_seamless_top_6", "x":180 }
 	],
-    "facing\u003deast,half\u003dbottom,open\u003dfalse,powered=true": {
-      "model": "block/trapdoor_monster_egg_cobblestone_bottom"
-    },
+    "facing\u003deast,half\u003dbottom,open\u003dfalse,powered=true": [
+      {"model": "block/trapdoor_monster_egg_cobblestone_bottom"},
+      {"model": "block/trapdoor_monster_egg_cobblestone_bottom_2"},
+      {"model": "block/trapdoor_monster_egg_cobblestone_bottom_3"},
+      {"model": "block/trapdoor_monster_egg_cobblestone_bottom_4"},
+      {"model": "block/trapdoor_monster_egg_cobblestone_bottom_5"}
+    ],
     "facing\u003dwest,half\u003dbottom,open\u003dfalse,powered=true": {
       "model": "block/trapdoor_mossy_brown_brick_bottom"
     },
@@ -123,9 +137,13 @@
 	{ "model": "block/trapdoor_double_slab_nether_brick_seamless_top_5" },
 	{ "model": "block/trapdoor_double_slab_nether_brick_seamless_top_6" }
 	],
-    "facing\u003deast,half\u003dtop,open\u003dfalse,powered=true": {
-      "model": "block/trapdoor_monster_egg_cobblestone_top"
-    },
+    "facing\u003deast,half\u003dtop,open\u003dfalse,powered=true": [
+      {"model": "block/trapdoor_monster_egg_cobblestone_top"},
+      {"model": "block/trapdoor_monster_egg_cobblestone_top_2"},
+      {"model": "block/trapdoor_monster_egg_cobblestone_top_3"},
+      {"model": "block/trapdoor_monster_egg_cobblestone_top_4"},
+      {"model": "block/trapdoor_monster_egg_cobblestone_top_5"}
+    ],
     "facing\u003dwest,half\u003dtop,open\u003dfalse,powered=true": {
       "model": "block/trapdoor_double_slab_nether_brick_top"
     },

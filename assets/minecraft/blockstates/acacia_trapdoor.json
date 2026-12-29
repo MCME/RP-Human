@@ -1,17 +1,77 @@
 {
     "variants": {
-        "facing=north,half=bottom,open=false,powered=false": { "model": "block/trapdoor_cobblestone_bottom" },
+        "facing=north,half=bottom,open=false,powered=false": [
+          {"model": "block/trapdoor_cobblestone_bottom"},
+          {"model": "block/trapdoor_cobblestone_bottom_2"},
+          {"model": "block/trapdoor_cobblestone_bottom_3"},
+          {"model": "block/trapdoor_cobblestone_bottom_4"},
+          {"model": "block/trapdoor_cobblestone_bottom_5"}
+        ],
         "facing=south,half=bottom,open=false,powered=false": { "model": "block/trapdoor_mixed_cobblestone_bottom"},
-        "facing=east,half=bottom,open=false,powered=false": { "model": "block/trapdoor_mossy_cobblestone_bottom"},
-        "facing=west,half=bottom,open=false,powered=false": { "model": "block/trapdoor_dark_cobblestone_bottom" },
-        "facing=north,half=top,open=false,powered=false": { "model": "block/trapdoor_cobblestone_top" },
+        "facing=east,half=bottom,open=false,powered=false": [
+          {"model": "block/trapdoor_mossy_cobblestone_bottom"},
+          {"model": "block/trapdoor_mossy_cobblestone_bottom_2"},
+          {"model": "block/trapdoor_mossy_cobblestone_bottom_3"},
+          {"model": "block/trapdoor_mossy_cobblestone_bottom_4"},
+          {"model": "block/trapdoor_mossy_cobblestone_bottom_5"}
+        ],
+        "facing=west,half=bottom,open=false,powered=false": [
+          {"model": "block/trapdoor_dark_cobblestone_bottom"},
+          {"model": "block/trapdoor_dark_cobblestone_bottom_2"},
+          {"model": "block/trapdoor_dark_cobblestone_bottom_3"},
+          {"model": "block/trapdoor_dark_cobblestone_bottom_4"},
+          {"model": "block/trapdoor_dark_cobblestone_bottom_5"}
+        ],
+        "facing=north,half=top,open=false,powered=false": [
+          {"model": "block/trapdoor_cobblestone_top"},
+          {"model": "block/trapdoor_cobblestone_top_2"},
+          {"model": "block/trapdoor_cobblestone_top_3"},
+          {"model": "block/trapdoor_cobblestone_top_4"},
+          {"model": "block/trapdoor_cobblestone_top_5"}
+        ],
         "facing=south,half=top,open=false,powered=false": { "model": "block/trapdoor_mixed_cobblestone_top" },
-        "facing=east,half=top,open=false,powered=false": { "model": "block/trapdoor_mossy_cobblestone_top" },
-        "facing=west,half=top,open=false,powered=false": { "model": "block/trapdoor_dark_cobblestone_top"},
-        "facing=north,half=bottom,open=true,powered=false": { "model": "block/trapdoor_cobblestone_open" },
-        "facing=south,half=bottom,open=true,powered=false": { "model": "block/trapdoor_cobblestone_open", "y": 180 },
-        "facing=east,half=bottom,open=true,powered=false": { "model": "block/trapdoor_cobblestone_open", "y": 90 },
-        "facing=west,half=bottom,open=true,powered=false": { "model": "block/trapdoor_cobblestone_open", "y": 270 },
+        "facing=east,half=top,open=false,powered=false": [
+          {"model": "block/trapdoor_mossy_cobblestone_top"},
+          {"model": "block/trapdoor_mossy_cobblestone_top_2"},
+          {"model": "block/trapdoor_mossy_cobblestone_top_3"},
+          {"model": "block/trapdoor_mossy_cobblestone_top_4"},
+          {"model": "block/trapdoor_mossy_cobblestone_top_5"}
+        ],
+        "facing=west,half=top,open=false,powered=false": [
+          {"model": "block/trapdoor_dark_cobblestone_top"},
+          {"model": "block/trapdoor_dark_cobblestone_top_2"},
+          {"model": "block/trapdoor_dark_cobblestone_top_3"},
+          {"model": "block/trapdoor_dark_cobblestone_top_4"},
+          {"model": "block/trapdoor_dark_cobblestone_top_5"}
+        ],
+        "facing=north,half=bottom,open=true,powered=false": [
+          {"model": "block/trapdoor_cobblestone_open"},
+          {"model": "block/trapdoor_cobblestone_open_2"},
+          {"model": "block/trapdoor_cobblestone_open_3"},
+          {"model": "block/trapdoor_cobblestone_open_4"},
+          {"model": "block/trapdoor_cobblestone_open_5"}
+        ],
+        "facing=south,half=bottom,open=true,powered=false": [
+          {"model": "block/trapdoor_cobblestone_open", "y": 180},
+          {"model": "block/trapdoor_cobblestone_open_2", "y": 180},
+          {"model": "block/trapdoor_cobblestone_open_3", "y": 180},
+          {"model": "block/trapdoor_cobblestone_open_4", "y": 180},
+          {"model": "block/trapdoor_cobblestone_open_5", "y": 180}
+        ],
+        "facing=east,half=bottom,open=true,powered=false": [
+          {"model": "block/trapdoor_cobblestone_open", "y": 90},
+          {"model": "block/trapdoor_cobblestone_open_2", "y": 90},
+          {"model": "block/trapdoor_cobblestone_open_3", "y": 90},
+          {"model": "block/trapdoor_cobblestone_open_4", "y": 90},
+          {"model": "block/trapdoor_cobblestone_open_5", "y": 90}
+        ],
+        "facing=west,half=bottom,open=true,powered=false": [
+          {"model": "block/trapdoor_cobblestone_open", "y": 270},
+          {"model": "block/trapdoor_cobblestone_open_2", "y": 270},
+          {"model": "block/trapdoor_cobblestone_open_3", "y": 270},
+          {"model": "block/trapdoor_cobblestone_open_4", "y": 270},
+          {"model": "block/trapdoor_cobblestone_open_5", "y": 270}
+        ],
         "facing=north,half=top,open=true,powered=false": { "model": "block/trapdoor_mixed_cobblestone_open" },
         "facing=south,half=top,open=true,powered=false": { "model": "block/trapdoor_mixed_cobblestone_open", "y": 180 },
         "facing=east,half=top,open=true,powered=false": { "model": "block/trapdoor_mixed_cobblestone_open", "y": 90 },
@@ -25,13 +85,61 @@
         "facing=south,half=top,open=false,powered=true": { "model": "block/table_corner_e" },
         "facing=east,half=top,open=false,powered=true": { "model": "block/table_corner_s" },
         "facing=west,half=top,open=false,powered=true": { "model": "block/table_corner_w"},
-        "facing=north,half=bottom,open=true,powered=true": { "model": "block/trapdoor_mossy_cobblestone_open" },
-        "facing=south,half=bottom,open=true,powered=true": { "model": "block/trapdoor_mossy_cobblestone_open", "y": 180 },
-        "facing=east,half=bottom,open=true,powered=true": { "model": "block/trapdoor_mossy_cobblestone_open", "y": 90 },
-        "facing=west,half=bottom,open=true,powered=true": { "model": "block/trapdoor_mossy_cobblestone_open", "y": 270 },
-        "facing=north,half=top,open=true,powered=true": { "model": "block/trapdoor_dark_cobblestone_open" },
-        "facing=south,half=top,open=true,powered=true": { "model": "block/trapdoor_dark_cobblestone_open", "y": 180 },
-        "facing=east,half=top,open=true,powered=true": { "model": "block/trapdoor_dark_cobblestone_open", "y": 90 },
-        "facing=west,half=top,open=true,powered=true": { "model": "block/trapdoor_dark_cobblestone_open", "y": 270 }
+        "facing=north,half=bottom,open=true,powered=true": [
+          {"model": "block/trapdoor_mossy_cobblestone_open"},
+          {"model": "block/trapdoor_mossy_cobblestone_open_2"},
+          {"model": "block/trapdoor_mossy_cobblestone_open_3"},
+          {"model": "block/trapdoor_mossy_cobblestone_open_4"},
+          {"model": "block/trapdoor_mossy_cobblestone_open_5"}
+        ],
+        "facing=south,half=bottom,open=true,powered=true": [
+          {"model": "block/trapdoor_mossy_cobblestone_open", "y": 180},
+          {"model": "block/trapdoor_mossy_cobblestone_open_2", "y": 180},
+          {"model": "block/trapdoor_mossy_cobblestone_open_3", "y": 180},
+          {"model": "block/trapdoor_mossy_cobblestone_open_4", "y": 180},
+          {"model": "block/trapdoor_mossy_cobblestone_open_5", "y": 180}
+        ],
+        "facing=east,half=bottom,open=true,powered=true": [
+          {"model": "block/trapdoor_mossy_cobblestone_open", "y": 90},
+          {"model": "block/trapdoor_mossy_cobblestone_open_2", "y": 90},
+          {"model": "block/trapdoor_mossy_cobblestone_open_3", "y": 90},
+          {"model": "block/trapdoor_mossy_cobblestone_open_4", "y": 90},
+          {"model": "block/trapdoor_mossy_cobblestone_open_5", "y": 90}
+        ],
+        "facing=west,half=bottom,open=true,powered=true": [
+          {"model": "block/trapdoor_mossy_cobblestone_open", "y": 270},
+          {"model": "block/trapdoor_mossy_cobblestone_open_2", "y": 270},
+          {"model": "block/trapdoor_mossy_cobblestone_open_3", "y": 270},
+          {"model": "block/trapdoor_mossy_cobblestone_open_4", "y": 270},
+          {"model": "block/trapdoor_mossy_cobblestone_open_5", "y": 270}
+        ],
+        "facing=north,half=top,open=true,powered=true": [
+          {"model": "block/trapdoor_dark_cobblestone_open"},
+          {"model": "block/trapdoor_dark_cobblestone_open_2"},
+          {"model": "block/trapdoor_dark_cobblestone_open_3"},
+          {"model": "block/trapdoor_dark_cobblestone_open_4"},
+          {"model": "block/trapdoor_dark_cobblestone_open_5"}
+        ],
+        "facing=south,half=top,open=true,powered=true": [
+          {"model": "block/trapdoor_dark_cobblestone_open", "y": 180},
+          {"model": "block/trapdoor_dark_cobblestone_open_2", "y": 180},
+          {"model": "block/trapdoor_dark_cobblestone_open_3", "y": 180},
+          {"model": "block/trapdoor_dark_cobblestone_open_4", "y": 180},
+          {"model": "block/trapdoor_dark_cobblestone_open_5", "y": 180}
+        ],
+        "facing=east,half=top,open=true,powered=true": [
+          {"model": "block/trapdoor_dark_cobblestone_open", "y": 90},
+          {"model": "block/trapdoor_dark_cobblestone_open_2", "y": 90},
+          {"model": "block/trapdoor_dark_cobblestone_open_3", "y": 90},
+          {"model": "block/trapdoor_dark_cobblestone_open_4", "y": 90},
+          {"model": "block/trapdoor_dark_cobblestone_open_5", "y": 90}
+        ],
+        "facing=west,half=top,open=true,powered=true": [
+          {"model": "block/trapdoor_dark_cobblestone_open", "y": 270},
+          {"model": "block/trapdoor_dark_cobblestone_open_2", "y": 270},
+          {"model": "block/trapdoor_dark_cobblestone_open_3", "y": 270},
+          {"model": "block/trapdoor_dark_cobblestone_open_4", "y": 270},
+          {"model": "block/trapdoor_dark_cobblestone_open_5", "y": 270}
+        ]
     }
 }

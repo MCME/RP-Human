@@ -9,34 +9,17 @@
         "powered": "false"
       },
       "apply": [
-	  {  "model": "block/dark_oak_door_bottom" },
-	  {  "model": "block/dark_oak_door_bottom_2" },
-	  {  "model": "block/dark_oak_door_bottom_3" },
-	  {  "model": "block/dark_oak_door_bottom_4" },
-	  {  "model": "block/dark_oak_door_bottom_5" },
-	  {  "model": "block/dark_oak_door_bottom_6" }
+	  {  "model": "block/dark_oak_door_bottom", "y": 90 },
+	  {  "model": "block/dark_oak_door_bottom_2", "y": 90 },
+	  {  "model": "block/dark_oak_door_bottom_3", "y": 90 },
+	  {  "model": "block/dark_oak_door_bottom_4", "y": 90 },
+	  {  "model": "block/dark_oak_door_bottom_5", "y": 90 },
+	  {  "model": "block/dark_oak_door_bottom_6", "y": 90 }
 	  ]
     },
     {
       "when": {
         "facing": "south",
-        "half": "lower",
-        "hinge": "left",
-        "open": "false",
-        "powered": "false"
-      },
-      "apply": [
-	  {  "model": "block/dark_oak_door_bottom", "y":90 },
-	  {  "model": "block/dark_oak_door_bottom_2", "y":90 },
-	  {  "model": "block/dark_oak_door_bottom_3", "y":90 },
-	  {  "model": "block/dark_oak_door_bottom_4", "y":90 },
-	  {  "model": "block/dark_oak_door_bottom_5", "y":90 },
-	  {  "model": "block/dark_oak_door_bottom_6", "y":90 }
-	  ]
-    },
-    {
-      "when": {
-        "facing": "west",
         "half": "lower",
         "hinge": "left",
         "open": "false",
@@ -53,7 +36,7 @@
     },
     {
       "when": {
-        "facing": "north",
+        "facing": "west",
         "half": "lower",
         "hinge": "left",
         "open": "false",
@@ -70,15 +53,36 @@
     },
     {
       "when": {
+        "facing": "north",
+        "half": "lower",
+        "hinge": "left",
+        "open": "false",
+        "powered": "false"
+      },
+      "apply": [
+	  {  "model": "block/dark_oak_door_bottom", "y":0 },
+	  {  "model": "block/dark_oak_door_bottom_2", "y":0 },
+	  {  "model": "block/dark_oak_door_bottom_3", "y":0 },
+	  {  "model": "block/dark_oak_door_bottom_4", "y":0 },
+	  {  "model": "block/dark_oak_door_bottom_5", "y":0 },
+	  {  "model": "block/dark_oak_door_bottom_6", "y":0 }
+	  ]
+    },
+    {
+      "when": {
         "facing": "east",
         "half": "lower",
         "hinge": "right",
         "open": "false",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/dark_oak_door_bottom_hinge"
-      }
+      "apply": [
+        {"model": "block/dark_oak_door_bottom_hinge", "y": 90},
+        {"model": "block/dark_oak_door_bottom_hinge_2", "y": 90},
+        {"model": "block/dark_oak_door_bottom_hinge_3", "y": 90},
+        {"model": "block/dark_oak_door_bottom_hinge_4", "y": 90},
+        {"model": "block/dark_oak_door_bottom_hinge_5", "y": 90}
+      ]
     },
     {
       "when": {
@@ -88,10 +92,13 @@
         "open": "false",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/dark_oak_door_bottom_hinge",
-        "y": 90
-      }
+      "apply": [
+        {"model": "block/dark_oak_door_bottom_hinge", "y": 180},
+        {"model": "block/dark_oak_door_bottom_hinge_2", "y": 180},
+        {"model": "block/dark_oak_door_bottom_hinge_3", "y": 180},
+        {"model": "block/dark_oak_door_bottom_hinge_4", "y": 180},
+        {"model": "block/dark_oak_door_bottom_hinge_5", "y": 180}
+      ]
     },
     {
       "when": {
@@ -101,10 +108,13 @@
         "open": "false",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/trapdoor_red_cobblestone_open",
-        "y": 270
-      }
+      "apply": [
+        {"model": "block/trapdoor_red_cobblestone_open", "y": 270},
+        {"model": "block/trapdoor_red_cobblestone_open_2", "y": 270},
+        {"model": "block/trapdoor_red_cobblestone_open_3", "y": 270},
+        {"model": "block/trapdoor_red_cobblestone_open_4", "y": 270},
+        {"model": "block/trapdoor_red_cobblestone_open_5", "y": 270}
+      ]
     },
     {
       "when": {
@@ -114,10 +124,13 @@
         "open": "false",
         "powered": "false"
       },
-      "apply": {
-        "model": "block/dark_oak_door_bottom_hinge",
-        "y": 270
-      }
+      "apply": [
+        {"model": "block/dark_oak_door_bottom_hinge", "y": 0},
+        {"model": "block/dark_oak_door_bottom_hinge_2", "y": 0},
+        {"model": "block/dark_oak_door_bottom_hinge_3", "y": 0},
+        {"model": "block/dark_oak_door_bottom_hinge_4", "y": 0},
+        {"model": "block/dark_oak_door_bottom_hinge_5", "y": 0}
+      ]
     },
     {
       "when": {
