@@ -1,8 +1,13 @@
 {
   "variants": {
-    "type=bottom": {
-      "model": "minecraft:block/elm_slab"
-    },
+    "type=bottom": [
+      {"model": "minecraft:block/elm_slab"},
+      {"model": "minecraft:block/elm_slab_2"},
+      {"model": "minecraft:block/elm_slab_3"},
+      {"model": "minecraft:block/elm_slab_4"},
+      {"model": "minecraft:block/elm_slab_5"},
+      {"model": "minecraft:block/elm_slab_6"}
+    ],
     "type=double": [
             { "model": "block/double_slab_deepslate_tile" },
 			{ "model": "block/double_slab_deepslate_tile_2" },
@@ -11,8 +16,13 @@
 			{ "model": "block/double_slab_deepslate_tile_5" },
 			{ "model": "block/double_slab_deepslate_tile_6" }
         ],
-    "type=top": {
-      "model": "minecraft:block/elm_slab_top"
-    }
+    "type=top": [
+      {"model": "minecraft:block/elm_slab_top"},
+      {"model": "minecraft:block/elm_slab_top_2"},
+      {"model": "minecraft:block/elm_slab_top_3"},
+      {"model": "minecraft:block/elm_slab_top_4"},
+      {"model": "minecraft:block/elm_slab_top_5"},
+      {"model": "minecraft:block/elm_slab_top_6"}
+    ]
   }
 }

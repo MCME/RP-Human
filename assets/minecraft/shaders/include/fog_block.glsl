@@ -40,7 +40,7 @@
 // its uneven edge, round the camera where it is clear.
 //
 // RP-Mordor's fog block, from ResourcePackScripts' toolbox (prototypes/fog) -
-// not its textured mist (mcme:block/mist) - made rarer, thinner and green,
+// not its textured mist (mcme:block/mist) - made rarer and thinner,
 // with a thick block and the clouds added.
 
 #define FLUID_FOG 5

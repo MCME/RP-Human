@@ -8,7 +8,14 @@
 						{ "model": "block/prismarine_brick_slab_5" },
 						{ "model": "block/prismarine_brick_slab_6" }
 						],
-        "type=top": { "model": "itemblock/upper_slab_double_slab_planks_acacia" },
+        "type=top": [
+          {"model": "itemblock/upper_slab_double_slab_planks_acacia"},
+          {"model": "itemblock/upper_slab_double_slab_planks_acacia_2"},
+          {"model": "itemblock/upper_slab_double_slab_planks_acacia_3"},
+          {"model": "itemblock/upper_slab_double_slab_planks_acacia_4"},
+          {"model": "itemblock/upper_slab_double_slab_planks_acacia_5"},
+          {"model": "itemblock/upper_slab_double_slab_planks_acacia_6"}
+        ],
         "type=double": [
 						{ "model": "block/prismarine_brick_double_slab" },
 						{ "model": "block/prismarine_brick_double_slab_2" },

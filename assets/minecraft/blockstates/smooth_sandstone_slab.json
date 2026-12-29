@@ -1,6 +1,10 @@
 {
     "variants": {
-        "type=top": { "model": "itemblock/upper_slab_double_slab_sandstone_seamless" },
+        "type=top": [
+          {"model": "itemblock/upper_slab_double_slab_sandstone_seamless"},
+          {"model": "itemblock/upper_slab_double_slab_sandstone_seamless_2"},
+          {"model": "itemblock/upper_slab_double_slab_sandstone_seamless_3"}
+        ],
         "type=double": { "model": "block/smooth_sandstone" },
 		"type=bottom": [
 			{ "model": "block/smooth_sandstone_slab" },

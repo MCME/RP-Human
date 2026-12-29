@@ -1,34 +1,126 @@
 {
     "variants": {
-        "facing=north,half=bottom,open=false,powered=false": { "model": "block/trapdoor_smooth_sandstone_bottom" },
-        "facing=south,half=bottom,open=false,powered=false": { "model": "block/trapdoor_mossy_large_sandstone_brick_bottom"},
+        "facing=north,half=bottom,open=false,powered=false": [
+          {"model": "block/trapdoor_smooth_sandstone_bottom"},
+          {"model": "block/trapdoor_smooth_sandstone_bottom_2"},
+          {"model": "block/trapdoor_smooth_sandstone_bottom_3"}
+        ],
+        "facing=south,half=bottom,open=false,powered=false": [
+          {"model": "block/trapdoor_mossy_large_sandstone_brick_bottom"},
+          {"model": "block/trapdoor_mossy_large_sandstone_brick_bottom_2"},
+          {"model": "block/trapdoor_mossy_large_sandstone_brick_bottom_3"}
+        ],
         "facing=east,half=bottom,open=false,powered=false": { "model": "block/trapdoor_sandstone_chiseled_bottom"},
-        "facing=west,half=bottom,open=false,powered=false": { "model": "block/trapdoor_mossy_small_sandstone_brick_bottom" },
-        "facing=north,half=top,open=false,powered=false": { "model": "block/trapdoor_sandstone_smooth_top" },
-        "facing=south,half=top,open=false,powered=false": { "model": "block/trapdoor_double_slab_sandstone_seamless_top"},
+        "facing=west,half=bottom,open=false,powered=false": [
+          {"model": "block/trapdoor_mossy_small_sandstone_brick_bottom"},
+          {"model": "block/trapdoor_mossy_small_sandstone_brick_bottom_2"},
+          {"model": "block/trapdoor_mossy_small_sandstone_brick_bottom_3"}
+        ],
+        "facing=north,half=top,open=false,powered=false": [
+          {"model": "block/trapdoor_sandstone_smooth_top"},
+          {"model": "block/trapdoor_sandstone_smooth_top_2"},
+          {"model": "block/trapdoor_sandstone_smooth_top_3"}
+        ],
+        "facing=south,half=top,open=false,powered=false": [
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_top"},
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_top_2"},
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_top_3"}
+        ],
         "facing=east,half=top,open=false,powered=false": { "model": "block/trapdoor_sandstone_chiseled_top"},
-        "facing=west,half=top,open=false,powered=false": { "model": "block/trapdoor_double_slab_red_sandstone_seamless_top"},
-        "facing=north,half=bottom,open=true,powered=false": { "model": "block/trapdoor_sandstone_smooth_open" },
-        "facing=south,half=bottom,open=true,powered=false": { "model": "block/trapdoor_sandstone_smooth_open", "y": 180 },
-        "facing=east,half=bottom,open=true,powered=false": { "model": "block/trapdoor_sandstone_smooth_open", "y": 90 },
-        "facing=west,half=bottom,open=true,powered=false": { "model": "block/trapdoor_sandstone_smooth_open", "y": 270 },
-        "facing=north,half=top,open=true,powered=false": { "model": "block/trapdoor_double_slab_sandstone_seamless_open"  },
-        "facing=south,half=top,open=true,powered=false": { "model": "block/trapdoor_double_slab_sandstone_seamless_open", "y": 180 },
-        "facing=east,half=top,open=true,powered=false": { "model": "block/trapdoor_double_slab_sandstone_seamless_open", "y": 90 },
-        "facing=west,half=top,open=true,powered=false": { "model": "block/trapdoor_double_slab_sandstone_seamless_open", "y": 270 },
+        "facing=west,half=top,open=false,powered=false": [
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_top"},
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_top_2"},
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_top_3"}
+        ],
+        "facing=north,half=bottom,open=true,powered=false": [
+          {"model": "block/trapdoor_sandstone_smooth_open"},
+          {"model": "block/trapdoor_sandstone_smooth_open_2"},
+          {"model": "block/trapdoor_sandstone_smooth_open_3"}
+        ],
+        "facing=south,half=bottom,open=true,powered=false": [
+          {"model": "block/trapdoor_sandstone_smooth_open", "y": 180},
+          {"model": "block/trapdoor_sandstone_smooth_open_2", "y": 180},
+          {"model": "block/trapdoor_sandstone_smooth_open_3", "y": 180}
+        ],
+        "facing=east,half=bottom,open=true,powered=false": [
+          {"model": "block/trapdoor_sandstone_smooth_open", "y": 90},
+          {"model": "block/trapdoor_sandstone_smooth_open_2", "y": 90},
+          {"model": "block/trapdoor_sandstone_smooth_open_3", "y": 90}
+        ],
+        "facing=west,half=bottom,open=true,powered=false": [
+          {"model": "block/trapdoor_sandstone_smooth_open", "y": 270},
+          {"model": "block/trapdoor_sandstone_smooth_open_2", "y": 270},
+          {"model": "block/trapdoor_sandstone_smooth_open_3", "y": 270}
+        ],
+        "facing=north,half=top,open=true,powered=false": [
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_open"},
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_open_2"},
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_open_3"}
+        ],
+        "facing=south,half=top,open=true,powered=false": [
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_open", "y": 180},
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_open_2", "y": 180},
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_open_3", "y": 180}
+        ],
+        "facing=east,half=top,open=true,powered=false": [
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_open", "y": 90},
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_open_2", "y": 90},
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_open_3", "y": 90}
+        ],
+        "facing=west,half=top,open=true,powered=false": [
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_open", "y": 270},
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_open_2", "y": 270},
+          {"model": "block/trapdoor_double_slab_sandstone_seamless_open_3", "y": 270}
+        ],
 		
-        "facing=north,half=bottom,open=false,powered=true": { "model": "block/trapdoor_large_sandstone_brick_bottom" },
+        "facing=north,half=bottom,open=false,powered=true": [
+          {"model": "block/trapdoor_large_sandstone_brick_bottom"},
+          {"model": "block/trapdoor_large_sandstone_brick_bottom_2"},
+          {"model": "block/trapdoor_large_sandstone_brick_bottom_3"},
+          {"model": "block/trapdoor_large_sandstone_brick_bottom_4"},
+          {"model": "block/trapdoor_large_sandstone_brick_bottom_5"}
+        ],
         "facing=south,half=bottom,open=false,powered=true": { "model": "block/unused_cross_0" },
-        "facing=east,half=bottom,open=false,powered=true": { "model": "block/trapdoor_small_sandstone_brick_bottom" },
+        "facing=east,half=bottom,open=false,powered=true": [
+          {"model": "block/trapdoor_small_sandstone_brick_bottom"},
+          {"model": "block/trapdoor_small_sandstone_brick_bottom_2"},
+          {"model": "block/trapdoor_small_sandstone_brick_bottom_3"}
+        ],
         "facing=west,half=bottom,open=false,powered=true": { "model": "block/unused_cross_0" },
-        "facing=north,half=top,open=false,powered=true": { "model": "block/trapdoor_large_sandstone_brick_top" },
-        "facing=east,half=top,open=false,powered=true": { "model": "block/trapdoor_small_sandstone_brick_top" },
+        "facing=north,half=top,open=false,powered=true": [
+          {"model": "block/trapdoor_large_sandstone_brick_top"},
+          {"model": "block/trapdoor_large_sandstone_brick_top_2"},
+          {"model": "block/trapdoor_large_sandstone_brick_top_3"},
+          {"model": "block/trapdoor_large_sandstone_brick_top_4"},
+          {"model": "block/trapdoor_large_sandstone_brick_top_5"}
+        ],
+        "facing=east,half=top,open=false,powered=true": [
+          {"model": "block/trapdoor_small_sandstone_brick_top"},
+          {"model": "block/trapdoor_small_sandstone_brick_top_2"},
+          {"model": "block/trapdoor_small_sandstone_brick_top_3"}
+        ],
 		"facing=south,half=top,open=false,powered=true": { "model": "mcme:block/red_bricks_flat_1x1arch"},
         "facing=west,half=top,open=false,powered=true": { "model": "mcme:block/red_bricks_flat_1x1arch", "y": 90},
-        "facing=north,half=bottom,open=true,powered=true": { "model": "block/trapdoor_double_slab_red_sandstone_seamless_open" },
-        "facing=south,half=bottom,open=true,powered=true": { "model": "block/trapdoor_double_slab_red_sandstone_seamless_open", "y": 180 },
-        "facing=east,half=bottom,open=true,powered=true": { "model": "block/trapdoor_double_slab_red_sandstone_seamless_open", "y": 90 },
-        "facing=west,half=bottom,open=true,powered=true": { "model": "block/trapdoor_double_slab_red_sandstone_seamless_open", "y": 270 },
+        "facing=north,half=bottom,open=true,powered=true": [
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_open"},
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_open_2"},
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_open_3"}
+        ],
+        "facing=south,half=bottom,open=true,powered=true": [
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_open", "y": 180},
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_open_2", "y": 180},
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_open_3", "y": 180}
+        ],
+        "facing=east,half=bottom,open=true,powered=true": [
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_open", "y": 90},
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_open_2", "y": 90},
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_open_3", "y": 90}
+        ],
+        "facing=west,half=bottom,open=true,powered=true": [
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_open", "y": 270},
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_open_2", "y": 270},
+          {"model": "block/trapdoor_double_slab_red_sandstone_seamless_open_3", "y": 270}
+        ],
         "facing=north,half=top,open=true,powered=true": { "model": "block/trapdoor_sandstone_chiseled_open"},
         "facing=south,half=top,open=true,powered=true": { "model": "block/trapdoor_sandstone_chiseled_open",  "y": 180 },
         "facing=east,half=top,open=true,powered=true": { "model": "block/trapdoor_sandstone_chiseled_open",  "y": 90 },

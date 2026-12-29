@@ -1,22 +1,65 @@
 {
-  "parent": "special-model-loader:builtin/obj",
-  "particle": "mcme:block/vines",
-  "flip_v": true,
-  "model": "mcme:models/block/vines.obj",
+  "textures": {"0": "mcme:block/vines", "particle": "mcme:block/vines"},
   "ambientocclusion": false,
-	"gui_light": "front",
-	"display": {
-        "thirdperson_righthand": {
-            "translation": [ 0, 0, 7],
-			"scale": [0.5, 0.5, 0.5]
-        },
-		"firstperson_righthand": {
-			"translation": [0, -2, 0],
-			"scale": [0.5, 0.5, 0.5]
-		},
-		"gui": {
-			"translation": [0, 0, 0],
-			"scale": [0.6, 0.6, 0.6]
-		}
-	}
+  "gui_light": "front",
+  "elements": [
+    {"name": "plane", "from": [-5.06154, -3.66861, 0.63502], "to": [17.06154, 7.40228, 0.63502], "rotation": {"x": -5.73829, "y": -3.52193, "z": 0.62181, "origin": [6, 1.86684, 0.63502]},
+      "faces": {
+        "south": {"uv": [11.34965, 12.69399, 5.81893, 15.46175], "texture": "#0"}
+      }},
+    {"name": "plane", "from": [-5.06154, 7.3614, 0.48469], "to": [17.06154, 18.73987, 0.48469], "rotation": {"x": 3.99087, "y": -3.52193, "z": 0.62181, "origin": [6, 13.05064, 0.48469]},
+      "faces": {
+        "south": {"uv": [11.32938, 9.8426, 5.79923, 12.68755], "texture": "#0"}
+      }},
+    {"name": "plane", "from": [0.31336, 3.47055, 1.65754], "to": [20.31336, 13.47055, 1.65754], "rotation": {"x": -20.68438, "y": 0.75323, "z": 12.59334, "origin": [10.31336, 8.47055, 1.65754]},
+      "faces": {
+        "south": {"uv": [0.375, 9.91667, 5.375, 7.41667], "texture": "#0"}
+      }},
+    {"name": "plane", "from": [-4.57876, 11.83515, 1.42101], "to": [15.42124, 21.83515, 1.42101], "rotation": {"x": -16.06556, "y": 7.98139, "z": 12.72474, "origin": [5.42124, 16.83515, 1.42101]},
+      "faces": {
+        "south": {"uv": [9.125, 6, 14.125, 8.5], "texture": "#0"}
+      }},
+    {"name": "plane", "from": [-5.83376, -0.87866, 0.91292], "to": [14.16624, 9.12134, 0.91292], "rotation": {"x": -24.93458, "y": -3.10864, "z": -9.71408, "origin": [4.16624, 4.12134, 0.91292]},
+      "faces": {
+        "south": {"uv": [0, 14.66667, 5, 12.16667], "texture": "#0"}
+      }}
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "translation": [
+        0,
+        0,
+        7
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_righthand": {
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "gui": {
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  }
 }

@@ -6,7 +6,11 @@
 			{ "model": "block/smooth_red_sandstone_slab", "y": 180 },
 			{ "model": "block/smooth_red_sandstone_slab", "y": 270 }
 			],
-        "type=top": { "model": "itemblock/upper_slab_double_slab_red_sandstone_seamless" },
+        "type=top": [
+          {"model": "itemblock/upper_slab_double_slab_red_sandstone_seamless"},
+          {"model": "itemblock/upper_slab_double_slab_red_sandstone_seamless_2"},
+          {"model": "itemblock/upper_slab_double_slab_red_sandstone_seamless_3"}
+        ],
         "type=double": { "model": "block/smooth_red_sandstone" }
     }
 }

@@ -136,10 +136,15 @@
           "open": "false",
           "powered": "false"
         },
-        "apply": {
-          "model": "block/vertical_slab_plaster",
-          "uvlock": true
-        }
+        "apply": [
+          {"model": "block/vertical_slab_plaster", "uvlock": true},
+          {"model": "block/vertical_slab_plaster_2", "uvlock": true},
+          {"model": "block/vertical_slab_plaster_3", "uvlock": true},
+          {"model": "block/vertical_slab_plaster_4", "uvlock": true},
+          {"model": "block/vertical_slab_plaster_5", "uvlock": true},
+          {"model": "block/vertical_slab_plaster_6", "uvlock": true},
+          {"model": "block/vertical_slab_plaster_7", "uvlock": true}
+        ]
       },
       {
         "when": {
@@ -148,11 +153,15 @@
           "open": "false",
           "powered": "false"
         },
-        "apply": {
-          "model": "block/vertical_slab_plaster",
-          "uvlock": true,
-          "y": 90
-        }
+        "apply": [
+          {"model": "block/vertical_slab_plaster", "uvlock": true, "y": 90},
+          {"model": "block/vertical_slab_plaster_2", "uvlock": true, "y": 90},
+          {"model": "block/vertical_slab_plaster_3", "uvlock": true, "y": 90},
+          {"model": "block/vertical_slab_plaster_4", "uvlock": true, "y": 90},
+          {"model": "block/vertical_slab_plaster_5", "uvlock": true, "y": 90},
+          {"model": "block/vertical_slab_plaster_6", "uvlock": true, "y": 90},
+          {"model": "block/vertical_slab_plaster_7", "uvlock": true, "y": 90}
+        ]
       },
       {
         "when": {
@@ -161,11 +170,15 @@
           "open": "false",
           "powered": "false"
         },
-        "apply": {
-          "model": "block/vertical_slab_plaster",
-          "uvlock": true,
-          "y": 180
-        }
+        "apply": [
+          {"model": "block/vertical_slab_plaster", "uvlock": true, "y": 180},
+          {"model": "block/vertical_slab_plaster_2", "uvlock": true, "y": 180},
+          {"model": "block/vertical_slab_plaster_3", "uvlock": true, "y": 180},
+          {"model": "block/vertical_slab_plaster_4", "uvlock": true, "y": 180},
+          {"model": "block/vertical_slab_plaster_5", "uvlock": true, "y": 180},
+          {"model": "block/vertical_slab_plaster_6", "uvlock": true, "y": 180},
+          {"model": "block/vertical_slab_plaster_7", "uvlock": true, "y": 180}
+        ]
       },
       {
         "when": {
@@ -174,11 +187,15 @@
           "open": "false",
           "powered": "false"
         },
-        "apply": {
-          "model": "block/vertical_slab_plaster",
-          "uvlock": true,
-          "y": 270
-        }
+        "apply": [
+          {"model": "block/vertical_slab_plaster", "uvlock": true, "y": 270},
+          {"model": "block/vertical_slab_plaster_2", "uvlock": true, "y": 270},
+          {"model": "block/vertical_slab_plaster_3", "uvlock": true, "y": 270},
+          {"model": "block/vertical_slab_plaster_4", "uvlock": true, "y": 270},
+          {"model": "block/vertical_slab_plaster_5", "uvlock": true, "y": 270},
+          {"model": "block/vertical_slab_plaster_6", "uvlock": true, "y": 270},
+          {"model": "block/vertical_slab_plaster_7", "uvlock": true, "y": 270}
+        ]
       },
       {
         "when": {
@@ -372,10 +389,12 @@
           "open": "false",
           "powered": "true"
         },
-        "apply": {
-          "model": "block/vertical_slab_dripstone",
-          "uvlock": true
-        }
+        "apply": [
+          {"model": "block/vertical_slab_dripstone", "uvlock": true},
+          {"model": "block/vertical_slab_dripstone_2", "uvlock": true},
+          {"model": "block/vertical_slab_dripstone_3", "uvlock": true},
+          {"model": "block/vertical_slab_dripstone_4", "uvlock": true}
+        ]
       },
       {
         "when": {
@@ -384,11 +403,12 @@
           "open": "false",
           "powered": "true"
         },
-        "apply": {
-          "model": "block/vertical_slab_dripstone",
-          "uvlock": true,
-          "y": 90
-        }
+        "apply": [
+          {"model": "block/vertical_slab_dripstone", "uvlock": true, "y": 90},
+          {"model": "block/vertical_slab_dripstone_2", "uvlock": true, "y": 90},
+          {"model": "block/vertical_slab_dripstone_3", "uvlock": true, "y": 90},
+          {"model": "block/vertical_slab_dripstone_4", "uvlock": true, "y": 90}
+        ]
       },
       {
         "when": {
@@ -397,11 +417,12 @@
           "open": "false",
           "powered": "true"
         },
-        "apply": {
-          "model": "block/vertical_slab_dripstone",
-          "uvlock": true,
-          "y": 180
-        }
+        "apply": [
+          {"model": "block/vertical_slab_dripstone", "uvlock": true, "y": 180},
+          {"model": "block/vertical_slab_dripstone_2", "uvlock": true, "y": 180},
+          {"model": "block/vertical_slab_dripstone_3", "uvlock": true, "y": 180},
+          {"model": "block/vertical_slab_dripstone_4", "uvlock": true, "y": 180}
+        ]
       },
       {
         "when": {
@@ -410,11 +431,12 @@
           "open": "false",
           "powered": "true"
         },
-        "apply": {
-          "model": "block/vertical_slab_dripstone",
-          "uvlock": true,
-          "y": 270
-        }
+        "apply": [
+          {"model": "block/vertical_slab_dripstone", "uvlock": true, "y": 270},
+          {"model": "block/vertical_slab_dripstone_2", "uvlock": true, "y": 270},
+          {"model": "block/vertical_slab_dripstone_3", "uvlock": true, "y": 270},
+          {"model": "block/vertical_slab_dripstone_4", "uvlock": true, "y": 270}
+        ]
       },
       {
         "when": {

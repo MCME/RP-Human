@@ -1,7 +1,71 @@
 {
-  "parent": "special-model-loader:builtin/obj",
-  "flip_v": true,
-  "model": "mcme:models/block/mist_3.obj",
-  "ambientocclusion": true
-  
+  "textures": {
+    "0": "mcme:block/mist_3",
+    "particle": "mcme:block/mist_3"
+  },
+  "ambientocclusion": true,
+  "elements": [
+    {
+      "from": [-4.9462, -1.69697, 8.22063],
+      "to": [18.51525, 21.329, 8.22063],
+      "rotation": {
+        "x": 44.99947,
+        "y": 0.24541,
+        "z": 44.75461,
+        "origin": [6.78453, 9.81601, 8.22063]
+      },
+      "faces": {
+        "south": {
+          "uv": [8, 0, 16, 8],
+          "texture": "#0"
+        },
+        "north": {
+          "uv": [16, 0, 8, 8],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "from": [-4.01132, -3.56544, 8.22495],
+      "to": [19.59897, 19.74903, 8.22495],
+      "rotation": {
+        "x": -42.24246,
+        "y": -45.23388,
+        "z": -7.86338,
+        "origin": [7.79382, 8.09179, 8.22495]
+      },
+      "faces": {
+        "south": {
+          "uv": [0, 0, 8, 8],
+          "rotation": 90,
+          "texture": "#0"
+        },
+        "north": {
+          "uv": [0, 8, 8, 0],
+          "rotation": 90,
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "from": [-3.16422, 9.38186, -3.33995],
+      "to": [20.59682, 9.38186, 20.42108],
+      "rotation": {
+        "x": 37.50052,
+        "y": -0.27534,
+        "z": -40.21127,
+        "origin": [8.7163, 9.38186, 8.54056]
+      },
+      "faces": {
+        "up": {
+          "uv": [8, 16, 0, 8],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [8, 8, 0, 16],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
 }

@@ -7,7 +7,12 @@
 						{ "model": "block/purpur_slab_4" },
 						{ "model": "block/purpur_slab_5" }
 						],
-		"type=bottom,waterlogged=true": { "model": "block/comparator_powered_compare_w" },
+		"type=bottom,waterlogged=true": [
+		  {"model": "block/comparator_powered_compare_w"},
+		  {"model": "block/comparator_powered_compare_w", "y": 90},
+		  {"model": "block/comparator_powered_compare_w", "y": 180},
+		  {"model": "block/comparator_powered_compare_w", "y": 270}
+		],
         "type=top": [
 						{ "model": "block/purpur_slab_top" },
 						{ "model": "block/purpur_slab_top_2" },

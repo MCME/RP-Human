@@ -1,19 +1,58 @@
 {
-  "parent": "special-model-loader:builtin/obj",
-  "particle": "mcme:block/bubble_coral_fan",
-  "flip_v": true,
-  "model": "mcme:models/block/bubble_coral_fan.obj",
-	"gui_light": "front",
-	"display": {
-		"firstperson_righthand": {
-			"rotation": [90, 0, 0],
-			"translation": [3.5, 0, 0],
-			"scale": [0.5, 0.5, 0.5]
-		},
-		"gui": {
-			"rotation": [90, 0, 0],
-			"translation": [0, 0.25, 0],
-			"scale": [0.6, 0.6, 0.6]
-		}
-	}
+  "textures": {"0": "minecraft:block/bubble_coral_fan", "particle": "mcme:block/bubble_coral_fan"},
+  "gui_light": "front",
+  "elements": [
+    {"name": "cube", "from": [7.99985, 0.12485, -9.19009], "to": [25.44003, 0.12485, 8.25009], "rotation": {"x": -0.26308, "y": 0, "z": -0.26308, "origin": [16.71994, 0.12485, -0.47]},
+      "faces": {
+        "up": {"uv": [8, 2.66667, 13.33333, 8], "texture": "#0"}
+      }},
+    {"name": "cube", "from": [7.99985, 0.12485, 8.24991], "to": [25.44003, 0.12485, 25.69009], "rotation": {"x": 0.26308, "y": 0, "z": -0.26308, "origin": [16.71994, 0.12485, 16.97]},
+      "faces": {
+        "up": {"uv": [8, 8, 13.33333, 13.33333], "texture": "#0"}
+      }},
+    {"name": "cube", "from": [-9.44015, 0.12485, -9.19009], "to": [8.00003, 0.12485, 8.25009], "rotation": {"x": -0.26308, "y": 0, "z": 0.26308, "origin": [-0.72006, 0.12485, -0.47]},
+      "faces": {
+        "up": {"uv": [2.66667, 2.66667, 8, 8], "texture": "#0"}
+      }},
+    {"name": "cube", "from": [-9.44015, 0.12485, 8.24991], "to": [8.00003, 0.12485, 25.69009], "rotation": {"x": 0.26308, "y": 0, "z": 0.26308, "origin": [-0.72006, 0.12485, 16.97]},
+      "faces": {
+        "up": {"uv": [2.66667, 8, 8, 13.33333], "texture": "#0"}
+      }}
+  ],
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "translation": [
+        3.5,
+        0,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "gui": {
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0.25,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  }
 }

@@ -26,10 +26,12 @@
         "y": 90
       }
     ],
-    "facing=east,half=upper,hinge=left,open=true,powered=true": {
-      "model": "minecraft:block/trapdoor_dripstone_open",
-      "y": 180
-    },
+    "facing=east,half=upper,hinge=left,open=true,powered=true": [
+      {"model": "minecraft:block/trapdoor_dripstone_open", "y": 180},
+      {"model": "minecraft:block/trapdoor_dripstone_open_2", "y": 180},
+      {"model": "minecraft:block/trapdoor_dripstone_open_3", "y": 180},
+      {"model": "minecraft:block/trapdoor_dripstone_open_4", "y": 180}
+    ],
     "facing=east,half=upper,hinge=right,open=false,powered=true": {
       "model": "minecraft:block/hanging_wood_sign_empty"
     },
@@ -59,10 +61,12 @@
         "model": "minecraft:block/white_stone_rim_2"
       }
     ],
-    "facing=north,half=upper,hinge=left,open=true,powered=true": {
-      "model": "minecraft:block/trapdoor_dripstone_open",
-      "y": 90
-    },
+    "facing=north,half=upper,hinge=left,open=true,powered=true": [
+      {"model": "minecraft:block/trapdoor_dripstone_open", "y": 90},
+      {"model": "minecraft:block/trapdoor_dripstone_open_2", "y": 90},
+      {"model": "minecraft:block/trapdoor_dripstone_open_3", "y": 90},
+      {"model": "minecraft:block/trapdoor_dripstone_open_4", "y": 90}
+    ],
     "facing=north,half=upper,hinge=right,open=false,powered=true": {
       "model": "minecraft:block/hanging_wood_sign_empty",
       "y": 270
@@ -97,10 +101,12 @@
         "y": 180
       }
     ],
-    "facing=south,half=upper,hinge=left,open=true,powered=true": {
-      "model": "minecraft:block/trapdoor_dripstone_open",
-      "y": 270
-    },
+    "facing=south,half=upper,hinge=left,open=true,powered=true": [
+      {"model": "minecraft:block/trapdoor_dripstone_open", "y": 270},
+      {"model": "minecraft:block/trapdoor_dripstone_open_2", "y": 270},
+      {"model": "minecraft:block/trapdoor_dripstone_open_3", "y": 270},
+      {"model": "minecraft:block/trapdoor_dripstone_open_4", "y": 270}
+    ],
     "facing=south,half=upper,hinge=right,open=false,powered=true": {
       "model": "minecraft:block/hanging_wood_sign_empty",
       "y": 90
@@ -132,9 +138,12 @@
         "y": 270
       }
     ],
-    "facing=west,half=upper,hinge=left,open=true,powered=true": {
-      "model": "minecraft:block/trapdoor_dripstone_open"
-    },
+    "facing=west,half=upper,hinge=left,open=true,powered=true": [
+      {"model": "minecraft:block/trapdoor_dripstone_open"},
+      {"model": "minecraft:block/trapdoor_dripstone_open_2"},
+      {"model": "minecraft:block/trapdoor_dripstone_open_3"},
+      {"model": "minecraft:block/trapdoor_dripstone_open_4"}
+    ],
     "facing=west,half=upper,hinge=right,open=false,powered=true": {
       "model": "minecraft:block/hanging_wood_sign_empty",
       "y": 180

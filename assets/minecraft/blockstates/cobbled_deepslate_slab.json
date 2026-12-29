@@ -1,7 +1,41 @@
 {
     "variants": {
-        "type=bottom": { "model": "block/cobbled_deepslate_slab" },
-        "type=top": { "model": "block/cobbled_deepslate_slab", "x":180 },
+        "type=bottom": [
+          {"model": "block/cobbled_deepslate_slab"},
+          {"model": "block/cobbled_deepslate_slab", "y": 90},
+          {"model": "block/cobbled_deepslate_slab", "y": 180},
+          {"model": "block/cobbled_deepslate_slab", "y": 270},
+          {"model": "block/cobbled_deepslate_slab_2"},
+          {"model": "block/cobbled_deepslate_slab_2", "y": 90},
+          {"model": "block/cobbled_deepslate_slab_2", "y": 180},
+          {"model": "block/cobbled_deepslate_slab_2", "y": 270},
+          {"model": "block/cobbled_deepslate_slab_3"},
+          {"model": "block/cobbled_deepslate_slab_3", "y": 90},
+          {"model": "block/cobbled_deepslate_slab_3", "y": 180},
+          {"model": "block/cobbled_deepslate_slab_3", "y": 270},
+          {"model": "block/cobbled_deepslate_slab_4"},
+          {"model": "block/cobbled_deepslate_slab_4", "y": 90},
+          {"model": "block/cobbled_deepslate_slab_4", "y": 180},
+          {"model": "block/cobbled_deepslate_slab_4", "y": 270}
+        ],
+        "type=top": [
+          {"model": "block/cobbled_deepslate_slab", "x": 180},
+          {"model": "block/cobbled_deepslate_slab", "x": 180, "y": 90},
+          {"model": "block/cobbled_deepslate_slab", "x": 180, "y": 180},
+          {"model": "block/cobbled_deepslate_slab", "x": 180, "y": 270},
+          {"model": "block/cobbled_deepslate_slab_2", "x": 180},
+          {"model": "block/cobbled_deepslate_slab_2", "x": 180, "y": 90},
+          {"model": "block/cobbled_deepslate_slab_2", "x": 180, "y": 180},
+          {"model": "block/cobbled_deepslate_slab_2", "x": 180, "y": 270},
+          {"model": "block/cobbled_deepslate_slab_3", "x": 180},
+          {"model": "block/cobbled_deepslate_slab_3", "x": 180, "y": 90},
+          {"model": "block/cobbled_deepslate_slab_3", "x": 180, "y": 180},
+          {"model": "block/cobbled_deepslate_slab_3", "x": 180, "y": 270},
+          {"model": "block/cobbled_deepslate_slab_4", "x": 180},
+          {"model": "block/cobbled_deepslate_slab_4", "x": 180, "y": 90},
+          {"model": "block/cobbled_deepslate_slab_4", "x": 180, "y": 180},
+          {"model": "block/cobbled_deepslate_slab_4", "x": 180, "y": 270}
+        ],
         "type=double":[
 			{ "model": "block/double_slab_cobbled_deepslate" },
 			{ "model": "block/double_slab_cobbled_deepslate_2" }

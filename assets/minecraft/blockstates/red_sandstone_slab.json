@@ -1,7 +1,15 @@
 {
     "variants": {
-        "type=bottom": { "model": "block/red_sandstone_slab" },
-        "type=top": { "model": "block/red_sandstone_slab_top" },
+        "type=bottom": [
+          {"model": "block/red_sandstone_slab"},
+          {"model": "block/red_sandstone_slab_2"},
+          {"model": "block/red_sandstone_slab_3"}
+        ],
+        "type=top": [
+          {"model": "block/red_sandstone_slab_top"},
+          {"model": "block/red_sandstone_slab_top_2"},
+          {"model": "block/red_sandstone_slab_top_3"}
+        ],
         "type=double": [
             { "model": "block/double_slab_red_sandstone" },
             { "model": "block/double_slab_red_sandstone_1" },

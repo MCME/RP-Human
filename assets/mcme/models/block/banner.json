@@ -1,6 +1,64 @@
 {
-  "parent": "special-model-loader:builtin/obj",
-  "particle": "mcme:block/banner",
-  "flip_v": true,
-  "model": "mcme:models/block/banner.obj"
+  "textures": {"0": "mcme:block/banner", "particle": "mcme:block/banner"},
+  "elements": [
+    {"name": "cube", "from": [0, -12.75, 0], "to": [32, 19.25, 0],
+      "faces": {
+        "north": {"uv": [0, 0, 8, 8.5], "texture": "#0"},
+        "south": {"uv": [8, 0, 16, 8.5], "texture": "#0"}
+      }},
+    {"name": "cube", "from": [-16, -12.75, -16], "to": [-16, 19.25, 16], "rotation": {"angle": 90, "axis": "y", "origin": [-16, 3.25, 0]},
+      "faces": {
+        "east": {"uv": [8, 0, 16, 8.5], "texture": "#0"},
+        "west": {"uv": [0, 0, 8, 8.5], "texture": "#0"}
+      }},
+    {"name": "cube", "from": [20.25, 0.25, -2], "to": [24.25, 31.75, -2], "rotation": {"angle": 90, "axis": "z", "origin": [22.25, 16, -2]},
+      "faces": {
+        "north": {"uv": [7.875, 16, 0, 15], "rotation": 90, "texture": "#0"}
+      }},
+    {"name": "cube", "from": [-11.25, 0.25, -2], "to": [-7.25, 31.75, -2], "rotation": {"angle": 90, "axis": "z", "origin": [-9.25, 16, -2]},
+      "faces": {
+        "north": {"uv": [15.75, 16, 7.875, 15], "rotation": 90, "texture": "#0"}
+      }},
+    {"name": "cube", "from": [28, 14, 0], "to": [32, 18, 0], "rotation": {"angle": 90, "axis": "y", "origin": [34, 16, -4]},
+      "faces": {
+        "south": {"uv": [6, 13.25, 7, 14.25], "texture": "#0"}
+      }},
+    {"name": "cube", "from": [-11.25, 0.25, 2], "to": [-7.25, 31.75, 2], "rotation": {"angle": 90, "axis": "z", "origin": [-9.25, 16, 2]},
+      "faces": {
+        "south": {"uv": [0, 15, 7.875, 16], "rotation": 90, "texture": "#0"}
+      }},
+    {"name": "cube", "from": [20.25, 0.25, 2], "to": [24.25, 31.75, 2], "rotation": {"angle": 90, "axis": "z", "origin": [22.25, 16, 2]},
+      "faces": {
+        "south": {"uv": [7.875, 15, 15.75, 16], "rotation": 90, "texture": "#0"}
+      }},
+    {"name": "cube", "from": [-16, 14, 0], "to": [-12, 18, 0], "rotation": {"angle": -90, "axis": "y", "origin": [-19.5, 16, -5.5]},
+      "faces": {
+        "south": {"uv": [6, 13.25, 7, 14.25], "texture": "#0"}
+      }},
+    {"name": "cube", "from": [-11.25, 18, -15.75], "to": [-7.25, 18, 15.75], "rotation": {"angle": 90, "axis": "y", "origin": [-9.25, 18, 0]},
+      "faces": {
+        "up": {"uv": [0, 15, 7.875, 16], "rotation": 90, "texture": "#0"}
+      }},
+    {"name": "cube", "from": [20.25, 18, -15.75], "to": [24.25, 18, 15.75], "rotation": {"angle": 90, "axis": "y", "origin": [22.25, 18, 0]},
+      "faces": {
+        "up": {"uv": [7.875, 15, 15.75, 16], "rotation": 90, "texture": "#0"}
+      }},
+    {"name": "cube", "from": [-11.25, 14, -15.75], "to": [-7.25, 14, 15.75], "rotation": {"angle": -90, "axis": "y", "origin": [-9.25, 14, 0]},
+      "faces": {
+        "down": {"uv": [0, 15, 7.875, 16], "rotation": 90, "texture": "#0"}
+      }},
+    {"name": "cube", "from": [20.25, 14, -15.75], "to": [24.25, 14, 15.75], "rotation": {"angle": -90, "axis": "y", "origin": [22.25, 14, 0]},
+      "faces": {
+        "down": {"uv": [7.875, 15, 15.75, 16], "rotation": 90, "texture": "#0"}
+      }},
+    {"name": "cube", "from": [-16, 9.5, -2], "to": [-12, 22.5, 2], "rotation": {"angle": 90, "axis": "z", "origin": [-22.75, 7.25, 0]},
+      "faces": {
+        "north": {"uv": [16, 12, 12.75, 13], "rotation": 90, "texture": "#0"},
+        "down": {"uv": [7, 12.75, 8, 13.75], "rotation": 90, "texture": "#0"},
+        "south": {"uv": [12.75, 13, 16, 12], "rotation": 90, "texture": "#0"},
+        "up": {"uv": [7, 12.75, 8, 13.75], "rotation": 90, "texture": "#0"},
+        "east": {"uv": [12.75, 13, 16, 12], "rotation": 90, "texture": "#0"},
+        "west": {"uv": [12.75, 13, 16, 12], "rotation": 90, "texture": "#0"}
+      }}
+  ]
 }
