@@ -1,6 +1,6 @@
 {
 	"multipart":[
-		{"when":{"down":true,"east":true,"north":true,"south":true,"up":true,"west":true},"apply":{"model":"block/replace" }},
+		{"when":{"down":true,"east":true,"north":true,"south":true,"up":true,"west":true},"apply":[{"model": "block/elven_blue_wall_planks", "weight": 2}, {"model": "block/elven_blue_wall_planks_2"}, {"model": "block/elven_blue_wall_planks_3"}, {"model": "block/elven_blue_wall_planks_4", "weight": 2}, {"model": "block/elven_blue_wall_planks_5"}, {"model": "block/elven_blue_wall_planks_6"}]},
 		{"when":{"down":false,"east":true,"north":true,"south":true,"up":true,"west":true},"apply":{"model":"block/replace"}},
 		{"when":{"down":true,"east":true,"north":true,"south":true,"up":false,"west":true},"apply":{"model":"block/replace"}},
 		{"when":{"down":false,"east":true,"north":true,"south":true,"up":false,"west":true},"apply":{"model":"block/replace"}},
