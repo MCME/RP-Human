@@ -56,3 +56,6 @@ float fogCloudPush(sampler2D atlas, vec2 uv) {
     }
     return 0.0;
 }
+
+// RP-Human: the elven floor, one large picture laid over the world
+#moj_import <minecraft:elven_floor.glsl>
