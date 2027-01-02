@@ -1,0 +1,1414 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "AND": [
+          {
+            "OR": [
+              {
+                "north": "low|tall",
+                "south": "low|tall",
+                "west": "none|tall",
+                "up": "true"
+              },
+              {
+                "east": "low|tall",
+                "south": "none|tall",
+                "west": "low|tall",
+                "up": "true"
+              },
+              {
+                "north": "low|tall",
+                "east": "none|tall",
+                "south": "low|tall",
+                "up": "true"
+              },
+              {
+                "south": "none|tall",
+                "west": "tall",
+                "up": "true"
+              },
+              {
+                "north": "none|tall",
+                "east": "low|tall",
+                "west": "low|tall",
+                "up": "true"
+              },
+              {
+                "south": "tall",
+                "west": "low|tall",
+                "up": "true"
+              },
+              {
+                "east": "none|tall",
+                "south": "tall",
+                "up": "true"
+              },
+              {
+                "east": "tall",
+                "south": "low|tall",
+                "up": "true"
+              },
+              {
+                "north": "none|tall",
+                "east": "tall",
+                "up": "true"
+              },
+              {
+                "north": "tall",
+                "west": "none|tall",
+                "up": "true"
+              }
+            ]
+          },
+          {
+            "OR": [
+              {
+                "up": "false"
+              },
+              {
+                "north": "low"
+              },
+              {
+                "east": "low"
+              },
+              {
+                "south": "low"
+              },
+              {
+                "west": "low"
+              },
+              {
+                "north": "none",
+                "east": "none"
+              },
+              {
+                "north": "none",
+                "south": "none"
+              },
+              {
+                "north": "none",
+                "west": "none"
+              },
+              {
+                "east": "none",
+                "south": "none"
+              },
+              {
+                "east": "none",
+                "west": "none"
+              },
+              {
+                "south": "none",
+                "west": "none"
+              },
+              {
+                "north": "tall",
+                "east": "tall",
+                "south": "tall",
+                "west": "tall"
+              }
+            ]
+          }
+        ]
+      },
+      "apply": [
+        { "model": "minecraft:block/tuff_brick_wall_post" },
+        { "model": "minecraft:block/tuff_brick_wall_post_2" },
+        { "model": "minecraft:block/tuff_brick_wall_post_3" }
+      ]
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": "low",
+            "up": "false"
+          },
+          {
+            "north": "low",
+            "south": "low|tall",
+            "west": "none|tall"
+          },
+          {
+            "north": "low",
+            "east": "low|tall",
+            "south": "none|tall",
+            "west": "low|tall"
+          },
+          {
+            "north": "low",
+            "east": "none|tall",
+            "south": "low|tall"
+          },
+          {
+            "north": "low",
+            "west": "tall"
+          }
+        ]
+      },
+      "apply": [
+        { "model": "minecraft:block/tuff_brick_wall_side", "uvlock": true },
+        { "model": "minecraft:block/tuff_brick_wall_side_2", "uvlock": true },
+        { "model": "minecraft:block/tuff_brick_wall_side_3", "uvlock": true }
+      ]
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "east": "low",
+            "up": "false"
+          },
+          {
+            "north": "low|tall",
+            "east": "low",
+            "south": "low|tall",
+            "west": "none|tall"
+          },
+          {
+            "east": "low",
+            "south": "none|tall",
+            "west": "low|tall"
+          },
+          {
+            "north": "none|tall",
+            "east": "low",
+            "west": "low|tall"
+          },
+          {
+            "north": "tall",
+            "east": "low"
+          }
+        ]
+      },
+      "apply": [
+        { "model": "minecraft:block/tuff_brick_wall_side", "uvlock": true, "y": 90 },
+        { "model": "minecraft:block/tuff_brick_wall_side_2", "uvlock": true, "y": 90 },
+        { "model": "minecraft:block/tuff_brick_wall_side_3", "uvlock": true, "y": 90 }
+      ]
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "south": "low",
+            "up": "false"
+          },
+          {
+            "north": "low|tall",
+            "south": "low",
+            "west": "none|tall"
+          },
+          {
+            "north": "low|tall",
+            "east": "none|tall",
+            "south": "low"
+          },
+          {
+            "north": "none|tall",
+            "east": "low|tall",
+            "south": "low",
+            "west": "low|tall"
+          },
+          {
+            "east": "tall",
+            "south": "low"
+          }
+        ]
+      },
+      "apply": [
+        { "model": "minecraft:block/tuff_brick_wall_side", "uvlock": true, "y": 180 },
+        { "model": "minecraft:block/tuff_brick_wall_side_2", "uvlock": true, "y": 180 },
+        { "model": "minecraft:block/tuff_brick_wall_side_3", "uvlock": true, "y": 180 }
+      ]
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "west": "low",
+            "up": "false"
+          },
+          {
+            "east": "low|tall",
+            "south": "none|tall",
+            "west": "low"
+          },
+          {
+            "north": "low|tall",
+            "east": "none|tall",
+            "south": "low|tall",
+            "west": "low"
+          },
+          {
+            "north": "none|tall",
+            "east": "low|tall",
+            "west": "low"
+          },
+          {
+            "south": "tall",
+            "west": "low"
+          }
+        ]
+      },
+      "apply": [
+        { "model": "minecraft:block/tuff_brick_wall_side", "uvlock": true, "y": 270 },
+        { "model": "minecraft:block/tuff_brick_wall_side_2", "uvlock": true, "y": 270 },
+        { "model": "minecraft:block/tuff_brick_wall_side_3", "uvlock": true, "y": 270 }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "OR": [
+              {
+                "north": "tall",
+                "west": "low|tall",
+                "up": "false"
+              },
+              {
+                "north": "tall",
+                "south": "low|tall"
+              },
+              {
+                "north": "tall",
+                "east": "low|tall"
+              },
+              {
+                "north": "tall",
+                "west": "none|tall",
+                "up": "true"
+              }
+            ]
+          },
+          {
+            "OR": [
+              {
+                "up": "false"
+              },
+              {
+                "north": "low"
+              },
+              {
+                "east": "low"
+              },
+              {
+                "south": "low"
+              },
+              {
+                "west": "low"
+              },
+              {
+                "north": "none",
+                "east": "none"
+              },
+              {
+                "north": "none",
+                "south": "none"
+              },
+              {
+                "north": "none",
+                "west": "none"
+              },
+              {
+                "east": "none",
+                "south": "none"
+              },
+              {
+                "east": "none",
+                "west": "none"
+              },
+              {
+                "south": "none",
+                "west": "none"
+              },
+              {
+                "north": "tall",
+                "east": "tall",
+                "south": "tall",
+                "west": "tall"
+              }
+            ]
+          }
+        ]
+      },
+      "apply": [
+        { "model": "minecraft:block/tuff_brick_wall_side_tall", "uvlock": true },
+        { "model": "minecraft:block/tuff_brick_wall_side_tall_2", "uvlock": true },
+        { "model": "minecraft:block/tuff_brick_wall_side_tall_3", "uvlock": true }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "OR": [
+              {
+                "east": "tall",
+                "west": "low|tall"
+              },
+              {
+                "east": "tall",
+                "south": "low|tall"
+              },
+              {
+                "north": "low|tall",
+                "east": "tall",
+                "up": "false"
+              },
+              {
+                "north": "none|tall",
+                "east": "tall",
+                "up": "true"
+              }
+            ]
+          },
+          {
+            "OR": [
+              {
+                "up": "false"
+              },
+              {
+                "north": "low"
+              },
+              {
+                "east": "low"
+              },
+              {
+                "south": "low"
+              },
+              {
+                "west": "low"
+              },
+              {
+                "north": "none",
+                "east": "none"
+              },
+              {
+                "north": "none",
+                "south": "none"
+              },
+              {
+                "north": "none",
+                "west": "none"
+              },
+              {
+                "east": "none",
+                "south": "none"
+              },
+              {
+                "east": "none",
+                "west": "none"
+              },
+              {
+                "south": "none",
+                "west": "none"
+              },
+              {
+                "north": "tall",
+                "east": "tall",
+                "south": "tall",
+                "west": "tall"
+              }
+            ]
+          }
+        ]
+      },
+      "apply": [
+        { "model": "minecraft:block/tuff_brick_wall_side_tall", "uvlock": true, "y": 90 },
+        { "model": "minecraft:block/tuff_brick_wall_side_tall_2", "uvlock": true, "y": 90 },
+        { "model": "minecraft:block/tuff_brick_wall_side_tall_3", "uvlock": true, "y": 90 }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "OR": [
+              {
+                "south": "tall",
+                "west": "low|tall"
+              },
+              {
+                "east": "low|tall",
+                "south": "tall",
+                "up": "false"
+              },
+              {
+                "north": "low|tall",
+                "south": "tall"
+              },
+              {
+                "east": "none|tall",
+                "south": "tall",
+                "up": "true"
+              }
+            ]
+          },
+          {
+            "OR": [
+              {
+                "up": "false"
+              },
+              {
+                "north": "low"
+              },
+              {
+                "east": "low"
+              },
+              {
+                "south": "low"
+              },
+              {
+                "west": "low"
+              },
+              {
+                "north": "none",
+                "east": "none"
+              },
+              {
+                "north": "none",
+                "south": "none"
+              },
+              {
+                "north": "none",
+                "west": "none"
+              },
+              {
+                "east": "none",
+                "south": "none"
+              },
+              {
+                "east": "none",
+                "west": "none"
+              },
+              {
+                "south": "none",
+                "west": "none"
+              },
+              {
+                "north": "tall",
+                "east": "tall",
+                "south": "tall",
+                "west": "tall"
+              }
+            ]
+          }
+        ]
+      },
+      "apply": [
+        { "model": "minecraft:block/tuff_brick_wall_side_tall", "uvlock": true, "y": 180 },
+        { "model": "minecraft:block/tuff_brick_wall_side_tall_2", "uvlock": true, "y": 180 },
+        { "model": "minecraft:block/tuff_brick_wall_side_tall_3", "uvlock": true, "y": 180 }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "OR": [
+              {
+                "south": "low|tall",
+                "west": "tall",
+                "up": "false"
+              },
+              {
+                "east": "low|tall",
+                "west": "tall"
+              },
+              {
+                "north": "low|tall",
+                "west": "tall"
+              },
+              {
+                "south": "none|tall",
+                "west": "tall",
+                "up": "true"
+              }
+            ]
+          },
+          {
+            "OR": [
+              {
+                "up": "false"
+              },
+              {
+                "north": "low"
+              },
+              {
+                "east": "low"
+              },
+              {
+                "south": "low"
+              },
+              {
+                "west": "low"
+              },
+              {
+                "north": "none",
+                "east": "none"
+              },
+              {
+                "north": "none",
+                "south": "none"
+              },
+              {
+                "north": "none",
+                "west": "none"
+              },
+              {
+                "east": "none",
+                "south": "none"
+              },
+              {
+                "east": "none",
+                "west": "none"
+              },
+              {
+                "south": "none",
+                "west": "none"
+              },
+              {
+                "north": "tall",
+                "east": "tall",
+                "south": "tall",
+                "west": "tall"
+              }
+            ]
+          }
+        ]
+      },
+      "apply": [
+        { "model": "minecraft:block/tuff_brick_wall_side_tall", "uvlock": true, "y": 270 },
+        { "model": "minecraft:block/tuff_brick_wall_side_tall_2", "uvlock": true, "y": 270 },
+        { "model": "minecraft:block/tuff_brick_wall_side_tall_3", "uvlock": true, "y": 270 }
+      ]
+    },
+    {
+      "when": {
+        "north": "tall",
+        "east": "none",
+        "south": "none",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_quarter" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3" }
+      ]
+    },
+    {
+      "when": {
+        "north": "tall",
+        "east": "none",
+        "south": "none",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_quarter" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3" },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3" }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "tall",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 90 }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "tall",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 90 }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "tall",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 180 }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "tall",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 180 }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "low",
+        "west": "tall",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 270 }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "low",
+        "west": "tall",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_2", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_quarter_3", "y": 270 }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "none",
+        "south": "none",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_stair", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_stair_2", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_stair_3", "y": 270 }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "none",
+        "south": "none",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_stair", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_stair_2", "y": 270 },
+        { "model": "block/tuff_bricks_framing_vertical_stair_3", "y": 270 }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "low",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_stair" },
+        { "model": "block/tuff_bricks_framing_vertical_stair_2" },
+        { "model": "block/tuff_bricks_framing_vertical_stair_3" }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "low",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_stair" },
+        { "model": "block/tuff_bricks_framing_vertical_stair_2" },
+        { "model": "block/tuff_bricks_framing_vertical_stair_3" }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "low",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_stair", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_stair_2", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_stair_3", "y": 90 }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "low",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_stair", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_stair_2", "y": 90 },
+        { "model": "block/tuff_bricks_framing_vertical_stair_3", "y": 90 }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "low",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_stair", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_stair_2", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_stair_3", "y": 180 }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "low",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_vertical_stair", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_stair_2", "y": 180 },
+        { "model": "block/tuff_bricks_framing_vertical_stair_3", "y": 180 }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_pillar" },
+        { "model": "block/tuff_bricks_framing_pillar_2" },
+        { "model": "block/tuff_bricks_framing_pillar_3" }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_pillar" },
+        { "model": "block/tuff_bricks_framing_pillar_2" },
+        { "model": "block/tuff_bricks_framing_pillar_3" }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "none",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_tuff_bricks",
+          "y": 180
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_2",
+          "y": 180
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_3",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "none",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_tuff_bricks",
+          "y": 180
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_2",
+          "y": 180
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_3",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_tuff_bricks",
+          "y": 270
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_2",
+          "y": 270
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_3",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "low",
+        "south": "none",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_tuff_bricks",
+          "y": 270
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_2",
+          "y": 270
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_3",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "low",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_tuff_bricks"
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_2"
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "low",
+        "west": "none",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_tuff_bricks"
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_2"
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "none",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_tuff_bricks",
+          "y": 90
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_2",
+          "y": 90
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_3",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "none",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/vertical_slab_tuff_bricks",
+          "y": 90
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_2",
+          "y": 90
+        },
+        {
+          "model": "block/vertical_slab_tuff_bricks_3",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "tall",
+        "east": "none",
+        "south": "none",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/tuff_bricks_framing_pillar_side"
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_2"
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "tall",
+        "east": "none",
+        "south": "none",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/tuff_bricks_framing_pillar_side"
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_2"
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "tall",
+        "south": "none",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/tuff_bricks_framing_pillar_side",
+          "y": 90
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_2",
+          "y": 90
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_3",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "tall",
+        "south": "none",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/tuff_bricks_framing_pillar_side",
+          "y": 90
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_2",
+          "y": 90
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_3",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "tall",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/tuff_bricks_framing_pillar_side",
+          "y": 180
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_2",
+          "y": 180
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_3",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "tall",
+        "west": "none",
+        "up": "false",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/tuff_bricks_framing_pillar_side",
+          "y": 180
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_2",
+          "y": 180
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_3",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "none",
+        "west": "tall",
+        "up": "false",
+        "waterlogged": "true"
+      },
+      "apply": [
+        {
+          "model": "block/tuff_bricks_framing_pillar_side",
+          "y": 270
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_2",
+          "y": 270
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_3",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "none",
+        "east": "none",
+        "south": "none",
+        "west": "tall",
+        "up": "false",
+        "waterlogged": "false"
+      },
+      "apply": [
+        {
+          "model": "block/tuff_bricks_framing_pillar_side",
+          "y": 270
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_2",
+          "y": 270
+        },
+        {
+          "model": "block/tuff_bricks_framing_pillar_side_3",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "low",
+        "south": "low",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "true"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_fancy_pillar" },
+        { "model": "block/tuff_bricks_framing_fancy_pillar_2" },
+        { "model": "block/tuff_bricks_framing_fancy_pillar_3" }
+      ]
+    },
+    {
+      "when": {
+        "north": "low",
+        "east": "low",
+        "south": "low",
+        "west": "low",
+        "up": "true",
+        "waterlogged": "false"
+      },
+      "apply": [
+        { "model": "block/tuff_bricks_framing_fancy_pillar" },
+        { "model": "block/tuff_bricks_framing_fancy_pillar_2" },
+        { "model": "block/tuff_bricks_framing_fancy_pillar_3" }
+      ]
+    },
+    {
+      "when": {
+        "east": "tall",
+        "north": "none",
+        "south": "tall",
+        "west": "tall",
+        "up": "true"
+      },
+      "apply": [
+        {
+          "model": "block/tuff_bricks_framing_threequarter",
+          "y": 0,
+          "uvlock": true
+        },
+        {
+          "model": "block/tuff_bricks_framing_threequarter_2",
+          "y": 0,
+          "uvlock": true
+        },
+        {
+          "model": "block/tuff_bricks_framing_threequarter_3",
+          "y": 0,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "east": "none",
+        "north": "tall",
+        "south": "tall",
+        "west": "tall",
+        "up": "true"
+      },
+      "apply": [
+        {
+          "model": "block/tuff_bricks_framing_threequarter",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "block/tuff_bricks_framing_threequarter_2",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "block/tuff_bricks_framing_threequarter_3",
+          "y": 90,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "east": "tall",
+        "north": "tall",
+        "south": "none",
+        "west": "tall",
+        "up": "true"
+      },
+      "apply": [
+        {
+          "model": "block/tuff_bricks_framing_threequarter",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "block/tuff_bricks_framing_threequarter_2",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "block/tuff_bricks_framing_threequarter_3",
+          "y": 180,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "east": "tall",
+        "north": "tall",
+        "south": "tall",
+        "west": "none",
+        "up": "true"
+      },
+      "apply": [
+        {
+          "model": "block/tuff_bricks_framing_threequarter",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "block/tuff_bricks_framing_threequarter_2",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "block/tuff_bricks_framing_threequarter_3",
+          "y": 270,
+          "uvlock": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "braid": "block/polished_basalt",
+    "front": "block/stone",
+    "particle": "block/polished_basalt"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        4
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0.0,
+            16.0,
+            16.0,
+            4.0
+          ],
+          "texture": "#braid",
+          "cullface": "down"
+        },
+        "up": {
+          "uv": [
+            0.0,
+            4.0,
+            16.0,
+            16.0
+          ],
+          "texture": "#braid",
+          "cullface": "up"
+        },
+        "north": {
+          "uv": [
+            16.0,
+            16.0,
+            0.0,
+            0.0
+          ],
+          "texture": "#braid"
+        },
+        "south": {
+          "uv": [
+            0.0,
+            16.0,
+            16.0,
+            0.0
+          ],
+          "texture": "#braid",
+          "cullface": "south"
+        },
+        "east": {
+          "uv": [
+            4,
+            0,
+            16,
+            16
+          ],
+          "texture": "#front",
+          "cullface": "east"
+        },
+        "west": {
+          "uv": [
+            4,
+            0,
+            16,
+            16
+          ],
+          "texture": "#front",
+          "cullface": "west"
+        }
+      }
+    }
+  ]
+}

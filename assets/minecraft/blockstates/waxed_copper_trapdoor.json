@@ -1,0 +1,17 @@
+{
+  "variants": {
+    "facing=north,half=top,open=false,powered=false": {"model": "block/trapdoor_stone_top"},
+    "facing=north,half=top,open=true,powered=false": {"model": "mcme:block/elven_arch_17", "y": 180},
+    "facing=east,half=top,open=true,powered=false": {"model": "mcme:block/elven_arch_17", "y": 270},
+    "facing=south,half=top,open=true,powered=false": {"model": "mcme:block/elven_arch_17"},
+    "facing=west,half=top,open=true,powered=false": {"model": "mcme:block/elven_arch_17", "y": 90},
+    "facing=north,half=bottom,open=true,powered=false": {"model": "mcme:block/elven_arch_17_22_right", "y": 180},
+    "facing=north,half=bottom,open=true,powered=true": {"model": "mcme:block/elven_arch_17_22_left", "y": 180},
+    "facing=east,half=bottom,open=true,powered=false": {"model": "mcme:block/elven_arch_17_22_right", "y": 270},
+    "facing=east,half=bottom,open=true,powered=true": {"model": "mcme:block/elven_arch_17_22_left", "y": 270},
+    "facing=south,half=bottom,open=true,powered=false": {"model": "mcme:block/elven_arch_17_22_right"},
+    "facing=south,half=bottom,open=true,powered=true": {"model": "mcme:block/elven_arch_17_22_left"},
+    "facing=west,half=bottom,open=true,powered=false": {"model": "mcme:block/elven_arch_17_22_right", "y": 90},
+    "facing=west,half=bottom,open=true,powered=true": {"model": "mcme:block/elven_arch_17_22_left", "y": 90}
+  }
+}

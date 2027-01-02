@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=south,in_wall=true,open=true,powered=true": {"model": "block/elven_pillar_base_upper_vertical_slab"},
+    "facing=west,in_wall=true,open=true,powered=true": {"model": "block/elven_pillar_base_upper_vertical_slab", "y": 90},
+    "facing=north,in_wall=true,open=true,powered=true": {"model": "block/elven_pillar_base_upper_vertical_slab", "y": 180},
+    "facing=east,in_wall=true,open=true,powered=true": {"model": "block/elven_pillar_base_upper_vertical_slab", "y": 270},
+    "facing=south,in_wall=false,open=true,powered=true": {"model": "block/elven_pillar_base_lower_vertical_slab"},
+    "facing=west,in_wall=false,open=true,powered=true": {"model": "block/elven_pillar_base_lower_vertical_slab", "y": 90},
+    "facing=north,in_wall=false,open=true,powered=true": {"model": "block/elven_pillar_base_lower_vertical_slab", "y": 180},
+    "facing=east,in_wall=false,open=true,powered=true": {"model": "block/elven_pillar_base_lower_vertical_slab", "y": 270},
+    "facing=south,in_wall=true,open=false,powered=false": [{"model": "block/elven_pillar_capital_vertical_slab"}, {"model": "block/elven_pillar_capital_vertical_slab_2"}, {"model": "block/elven_pillar_capital_vertical_slab_3"}, {"model": "block/elven_pillar_capital_vertical_slab_4"}],
+    "facing=west,in_wall=true,open=false,powered=false": [{"model": "block/elven_pillar_capital_vertical_slab", "y": 90}, {"model": "block/elven_pillar_capital_vertical_slab_2", "y": 90}, {"model": "block/elven_pillar_capital_vertical_slab_3", "y": 90}, {"model": "block/elven_pillar_capital_vertical_slab_4", "y": 90}],
+    "facing=north,in_wall=true,open=false,powered=false": [{"model": "block/elven_pillar_capital_vertical_slab", "y": 180}, {"model": "block/elven_pillar_capital_vertical_slab_2", "y": 180}, {"model": "block/elven_pillar_capital_vertical_slab_3", "y": 180}, {"model": "block/elven_pillar_capital_vertical_slab_4", "y": 180}],
+    "facing=east,in_wall=true,open=false,powered=false": [{"model": "block/elven_pillar_capital_vertical_slab", "y": 270}, {"model": "block/elven_pillar_capital_vertical_slab_2", "y": 270}, {"model": "block/elven_pillar_capital_vertical_slab_3", "y": 270}, {"model": "block/elven_pillar_capital_vertical_slab_4", "y": 270}],
+    "facing=south,in_wall=true,open=false,powered=true": {"model": "block/elven_pillar_braid_upper_vertical_slab"},
+    "facing=west,in_wall=true,open=false,powered=true": {"model": "block/elven_pillar_braid_upper_vertical_slab", "y": 90},
+    "facing=north,in_wall=true,open=false,powered=true": {"model": "block/elven_pillar_braid_upper_vertical_slab", "y": 180},
+    "facing=east,in_wall=true,open=false,powered=true": {"model": "block/elven_pillar_braid_upper_vertical_slab", "y": 270},
+    "facing=south,in_wall=false,open=false,powered=true": {"model": "block/elven_pillar_braid_lower_vertical_slab"},
+    "facing=west,in_wall=false,open=false,powered=true": {"model": "block/elven_pillar_braid_lower_vertical_slab", "y": 90},
+    "facing=north,in_wall=false,open=false,powered=true": {"model": "block/elven_pillar_braid_lower_vertical_slab", "y": 180},
+    "facing=east,in_wall=false,open=false,powered=true": {"model": "block/elven_pillar_braid_lower_vertical_slab", "y": 270},
+    "facing=south,in_wall=false,open=true,powered=false": [{"model": "block/elven_pillar_braid_middle_vertical_slab"}, {"model": "block/elven_pillar_braid_middle_vertical_slab_2"}],
+    "facing=west,in_wall=false,open=true,powered=false": [{"model": "block/elven_pillar_braid_middle_vertical_slab", "y": 90}, {"model": "block/elven_pillar_braid_middle_vertical_slab_2", "y": 90}],
+    "facing=north,in_wall=false,open=true,powered=false": [{"model": "block/elven_pillar_braid_middle_vertical_slab", "y": 180}, {"model": "block/elven_pillar_braid_middle_vertical_slab_2", "y": 180}],
+    "facing=east,in_wall=false,open=true,powered=false": [{"model": "block/elven_pillar_braid_middle_vertical_slab", "y": 270}, {"model": "block/elven_pillar_braid_middle_vertical_slab_2", "y": 270}]
+  }
+}
