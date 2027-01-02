@@ -2,10 +2,6 @@
   "variants": {
     "facing=west,half=top,open=false,powered=true": {"model": "mcme:block/small_stone_bricks_flat_1x1arch", "y": 90},
     "facing=south,half=top,open=false,powered=true": {"model": "mcme:block/small_stone_bricks_flat_1x1arch"},
-    "facing=north,half=top,open=true,powered=false": {"model": "block/elven_arch_round_north"},
-    "facing=east,half=top,open=true,powered=false": {"model": "block/elven_arch_round_east"},
-    "facing=south,half=top,open=true,powered=false": {"model": "block/elven_arch_round_south"},
-    "facing=west,half=top,open=true,powered=false": {"model": "block/elven_arch_round_west"},
     "facing=north,half=top,open=true,powered=true": {"model": "block/elven_gate_tracery_one_north"},
     "facing=east,half=top,open=true,powered=true": {"model": "block/elven_gate_tracery_one_east"},
     "facing=south,half=top,open=true,powered=true": {"model": "block/elven_gate_tracery_one_south"},
@@ -14,9 +10,15 @@
     "facing=south,half=bottom,open=false,powered=false": [{"model": "block/elven_arch_braid_thin_slab", "y": 90}, {"model": "block/elven_arch_braid_thin_slab_2", "y": 90}, {"model": "block/elven_arch_braid_thin_slab_3", "y": 90}, {"model": "block/elven_arch_braid_thin_slab_4", "y": 90}],
     "facing=east,half=top,open=false,powered=false": [{"model": "block/elven_arch_braid_thin_slab_top"}, {"model": "block/elven_arch_braid_thin_slab_top_2"}, {"model": "block/elven_arch_braid_thin_slab_top_3"}, {"model": "block/elven_arch_braid_thin_slab_top_4"}],
     "facing=south,half=top,open=false,powered=false": [{"model": "block/elven_arch_braid_thin_slab_top", "y": 90}, {"model": "block/elven_arch_braid_thin_slab_top_2", "y": 90}, {"model": "block/elven_arch_braid_thin_slab_top_3", "y": 90}, {"model": "block/elven_arch_braid_thin_slab_top_4", "y": 90}],
-    "facing=north,half=bottom,open=true,powered=false": {"model": "mcme:block/elven_arch_17_45", "y": 180},
-    "facing=east,half=bottom,open=true,powered=false": {"model": "mcme:block/elven_arch_17_45_turned", "y": 270},
     "facing=south,half=bottom,open=true,powered=false": {"model": "mcme:block/elven_arch_17_45"},
-    "facing=west,half=bottom,open=true,powered=false": {"model": "mcme:block/elven_arch_17_45_turned", "y": 90}
+    "facing=west,half=bottom,open=true,powered=false": {"model": "mcme:block/elven_arch_17_45_turned", "y": 90},
+    "facing=east,half=top,open=false,powered=true": {"model": "mcme:block/elven_arch_doorway_5"},
+    "facing=north,half=top,open=false,powered=true": {"model": "mcme:block/elven_arch_doorway_5", "y": 270},
+    "facing=east,half=bottom,open=true,powered=false": {"model": "mcme:block/elven_arch_doorway_5_45"},
+    "facing=north,half=bottom,open=true,powered=false": {"model": "mcme:block/elven_arch_doorway_5_45_turned", "y": 270},
+    "facing=east,half=bottom,open=true,powered=true": {"model": "mcme:block/elven_arch_doorway_5_22_right"},
+    "facing=north,half=bottom,open=true,powered=true": {"model": "mcme:block/elven_arch_doorway_5_22_right", "y": 270},
+    "facing=west,half=bottom,open=true,powered=true": {"model": "mcme:block/elven_arch_doorway_5_22_left", "y": 180},
+    "facing=south,half=bottom,open=true,powered=true": {"model": "mcme:block/elven_arch_doorway_5_22_left", "y": 90}
   }
 }

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=down,powered=false": {"model": "mcme:block/elven_tracery_curve", "y": 90},
+    "facing=down,powered=true": {"model": "minecraft:block/lightning_rod_on", "x": 180},
+    "facing=east,powered=false": {"model": "mcme:block/elven_tracery_plain_arch"},
+    "facing=east,powered=true": {"model": "minecraft:block/lightning_rod_on", "x": 90, "y": 90},
+    "facing=north,powered=false": {"model": "mcme:block/elven_tracery_plain_arch", "y": 270},
+    "facing=north,powered=true": {"model": "minecraft:block/lightning_rod_on", "x": 90},
+    "facing=south,powered=false": {"model": "mcme:block/elven_tracery_tall_crown_upper", "y": 270},
+    "facing=south,powered=true": {"model": "minecraft:block/lightning_rod_on", "x": 90, "y": 180},
+    "facing=up,powered=false": {"model": "mcme:block/elven_tracery_curve", "y": 270},
+    "facing=up,powered=true": {"model": "minecraft:block/lightning_rod_on"},
+    "facing=west,powered=false": {"model": "mcme:block/elven_tracery_tall_crown_upper"},
+    "facing=west,powered=true": {"model": "minecraft:block/lightning_rod_on", "x": 90, "y": 270}
+  }
+}
